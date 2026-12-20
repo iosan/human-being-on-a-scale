@@ -1,0 +1,32 @@
+# Changelog
+
+All notable changes to this project are listed here. Versions follow
+[Semantic Versioning](https://semver.org): the first number changes when something stops
+working as before, the second for new features, the third for corrections.
+
+## [1.0.0] - 2026-12-20
+
+First version.
+
+### Added
+
+- A little person on the front edge of the left pan, with 13 sequences and many small
+  actions: sitting and dangling, happy, sad, angry, afraid, stumbling and more.
+- A life of their own: relaxed actions in random order when nobody interferes.
+- The right pan can be pulled with the mouse, a finger or the arrow keys. The person gets
+  surprised, sad, angry or afraid, or loses their balance.
+- A scale whose bar, needle and pans swing with the person's movements.
+- 16 faces that can be combined with any body.
+- Buttons and keys to choose every action, and a placement mode for positioning.
+- Scripts that cut the image sheets into aligned frames and moving parts.
+- Tests, including one that uses the site in a real browser.
+- Automatic tests for branches, and publishing on GitHub Pages from `main`.
+
+### Fixed
+
+- The site no longer gets stuck while loading: images are requested a few at a time and
+  repeated if the web host refuses them.
+- An action chosen right after letting go of the pan is no longer replaced by a random one.
+- Touching the pan gently while the scale still sways no longer makes the person stumble.
+
+[1.0.0]: https://github.com/iosan/human-being-on-a-scale/releases/tag/v1.0.0

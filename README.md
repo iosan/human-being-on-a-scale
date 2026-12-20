@@ -12,7 +12,7 @@ The site is plain HTML, CSS and JavaScript on a canvas, without a framework or b
 
 ## Run it
 
-You need [Node.js](https://nodejs.org) 20.11 or newer. There is nothing to install.
+You need [Node.js](https://nodejs.org) 22 or newer. There is nothing to install.
 
 ```
 npm start
@@ -55,7 +55,7 @@ site/            the website; this folder is all a web host needs
   assets/          cut images (generated)
 art/             original images, generated with Google Gemini
 tools/           Python scripts that cut art/ into site/assets/
-test/            tests, run with "npm test"
+test/            tests, some of them in a real browser
 server.js        local server for development
 ```
 
@@ -104,10 +104,30 @@ site/assets/human/02_sit/
 To add a sheet, save it in `art/`, add it to `SEQUENCES` and run the command again.
 `face("proud", ANGRY, [36])` puts a face from `art/faces.jpeg` on another frame's body.
 
-## GitHub Pages
+## Tests
 
-Every push to `main` runs the tests and then publishes `site/` on GitHub Pages
-(`.github/workflows/pages.yml`).
+```
+npm test             # all tests
+npm run coverage     # the same, with the share of tested lines
+```
+
+`test/app.test.js` uses the site like a visitor, in an installed Chrome or Edge without a
+window. Set `BROWSER_PATH` if it is not found.
+
+## Branches, versions and publishing
+
+- Every push to a branch, and every pull request, runs the tests
+  (`.github/workflows/test.yml`).
+- Every push to `main` runs the tests and, if they pass, publishes `site/` on GitHub Pages
+  (`.github/workflows/pages.yml`).
+
+For a new version, describe the changes in [CHANGELOG.md](CHANGELOG.md), set the same
+number in `package.json`, and after merging to `main`:
+
+```
+git tag v1.2.3
+git push origin v1.2.3
+```
 
 ## Put it on a real web server
 

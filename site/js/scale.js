@@ -26,6 +26,8 @@ export class Scale {
       this.effort = 0;
       return;
     }
+    // Swaying from before is not the fault of whoever takes hold now.
+    if (this.pulledTo === null) this.shake = 0;
     const { rest, give } = this.balance;
     this.effort = Math.atan(y / (this.hang.pan_right[0] - this.hinge[1])) / RAD;
     this.pulledTo = rest + give * Math.tanh(this.effort / give / 1.5);

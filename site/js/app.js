@@ -308,6 +308,8 @@ function express(mood) {
 function react(passed) {
   const now = seconds();
   const mood = temper.update(now, scale.effort);
+  // The user has already chosen something else: there is nothing to calm down from.
+  if (mood === 'calm' && !feeling && !stumbling) return;
   if (mood) {
     feeling = mood === 'calm' ? null : mood;
     if (feeling) choiceLeft = 0;
