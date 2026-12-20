@@ -2,7 +2,8 @@
 
 A little person lives on the front edge of an old brass scale. Left alone, they dangle
 their legs, dream, smile and sometimes jump for joy. Pull the other pan and they are not
-amused: they get sad, angry or worried, or lose their balance.
+amused: they get sad, angry or worried, slip, trip or stumble, and if you do not stop, they
+duck and cover.
 
 **[Try it here](https://iosan.github.io/human-being-on-a-scale/)**
 
@@ -25,25 +26,28 @@ browsers do not let local files load other files.
 
 | Control | Effect |
 |---|---|
-| Pull the right pan, or hold the up or down arrow key | The person reacts (see below) |
-| First row of buttons, or keys 1 to 9 and 0 | Choose what the person does |
+| Tap or pull the right pan, or hold the up or down arrow key | The person reacts (see below) |
+| First row of buttons; keys 1 to 9 and 0 for the first ten sequences | Choose what the person does |
 | Second row, or the left and right arrow keys | Repeat one small action |
 | "On their own" | Back to relaxed, random behaviour |
 
-How the person takes the pulling:
+How the person takes it depends on what you do with the pan:
 
-- **gently:** surprised, then sad
-- **for a long time, or touching the pan three times in a row:** angry and arguing
-- **five times in a row:** they duck and cover until you leave them alone
-- **very hard:** afraid
-- **rocking or jerking:** they stumble until it stops
-- **any touch:** someone standing may slip or trip
+| You | The person |
+|---|---|
+| pull gently | is surprised, then sad |
+| start to pull while they stand | sometimes slips or trips |
+| rock or jerk it | stumbles or trips until it stops |
+| hold it for a long time, or touch it 3 times within 20 seconds | gets angry and argues |
+| touch it 5 times within 20 seconds | ducks and covers, whatever else you do |
+| pull very hard | is afraid |
+
+A single tap does nothing, but every tap counts as a touch. A few seconds after you let go,
+it is forgiven; coming out of cover takes about twice as
+long. Every action starts and ends standing, so someone sitting always stands up first.
 
 The words in the background, such as peace, freedom and hope, are shaken as well and fade
 away. They come back when the person is in a good mood again, or when you choose an action.
-
-A few seconds after you let go, it is forgiven. Every action starts and ends standing, so
-someone sitting always stands up first.
 
 ## Project layout
 
@@ -53,7 +57,7 @@ site/            the website; this folder is all a web host needs
   js/player.js     which frame comes next
   js/idle.js       what the person does when left alone
   js/temper.js     how pulling changes the mood
-  js/scale.js      the swinging scale
+  js/scale.js      the swinging scale: bar, needle and hanging pans
   js/loader.js     loads the images, a few at a time
   js/humanity_watermarks.js    the words drifting in the background
   humanity_watermarks.json     these words in 18 languages
@@ -74,9 +78,9 @@ Everything is in `site/config.json`; reload the page after a change.
 |---|---|
 | `fps`, `hurry` | Playback speed, and how much faster it gets while another action waits |
 | `idle` | Life alone: `often` a sequence is picked, chance to `stay` with it, `seconds` per action; `afterChoice`: seconds until they go back to it after a button |
-| `moods` | Actions that can show each feeling; one is picked at random |
-| `temper` | Limits for the feelings, e.g. `{ "patience": 10 }`; see `site/js/temper.js` |
-| `stumble` | `shake`: how heavy a movement must be; `chance`: slipping at a touch; `shaken` and `touched`: sequences to choose from for each |
+| `moods` | Actions that can show each feeling (`surprised`, `sad`, `angry`, `afraid`, `hiding`); one is picked at random |
+| `temper` | Limits for the feelings, not in the file until you add it, e.g. `{ "pulls": 4, "cover": 8 }`. `pulls` and `cover`: touches until they get angry or take cover; `within`: in how many seconds; `patience`: seconds of holding until they get angry; `calmAfter` and `hide`: seconds until it is forgiven or they come out of cover; the others are in `site/js/temper.js` |
+| `stumble` | `shaken` and `touched`: sequences to choose from when the scale is shaken or someone starts to pull; `shake`: how heavy a movement must be; `chance`: how often starting to pull does it (0 to 1); `atLeast`: seconds it lasts; `pause`: seconds until it can happen again |
 | `balance` | `rest`: resting angle; `give`: how far pulling moves the bar; `reaction`: how much the person's movements shake it; `swing`, `damping`, `max` |
 | `humanity_watermarks` | Words in the background: how many are there `atOnce`, `opacity`, `size` in pixels (from, to), how many `words` fade into each other at one place (from, to), `seconds` per word, and for how many seconds they `shake` before they are gone |
 | `edge`, `figureHeight` | Place and size of the person, in pixels of the scale |
@@ -110,7 +114,19 @@ site/assets/human/02_sit/
 ```
 
 To add a sheet, save it in `art/`, add it to `SEQUENCES` and run the command again.
-`face("proud", ANGRY, [36])` puts a face from `art/faces.jpeg` on another frame's body.
+`face("proud", ANGRY, [36])` puts a face from `art/faces.jpeg` on another frame's body. A new sequence gets its button by itself; to
+make it a reaction as well, name it under `moods` or `stumble` in `config.json`.
+
+`npm run scale` puts the scale together from three images:
+
+| Image in `art/` | Used for |
+|---|---|
+| `scale_variante_b.jpeg` | pole, bar and needle |
+| `scale_variable.jpeg` | flat pans with chains, hooks, and the dial |
+| `scale_flat_pan.png` | bolt |
+
+The result is one picture per moving part in `site/assets/scale/`, and `scale.json` with
+their places, the `pivot` the bar turns around, and the points where the pans `hang`.
 
 ## Tests
 

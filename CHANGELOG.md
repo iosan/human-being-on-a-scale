@@ -8,8 +8,8 @@ working as before, the second for new features, the third for corrections.
 
 ### Added
 
-- Two new sequences, "Slide" and "Trip". Touching the right pan can make someone standing
-  slip or trip, and rocking it makes them stumble or trip.
+- Two new sequences, "Slide" and "Trip". Starting to pull the right pan can make
+  someone standing slip or trip, and rocking it makes them stumble or trip.
 - Touched five times in a row, the person ducks and covers until they are left alone.
 
 ### Changed
