@@ -33,9 +33,11 @@ browsers do not let local files load other files.
 How the person takes the pulling:
 
 - **gently:** surprised, then sad
-- **for a long time, or three times in a row:** angry
+- **for a long time, or touching the pan three times in a row:** angry and arguing
+- **five times in a row:** they duck and cover until you leave them alone
 - **very hard:** afraid
-- **rocking or jerking:** they stumble until it stops; any touch may do that too
+- **rocking or jerking:** they stumble until it stops
+- **any touch:** someone standing may slip or trip
 
 The words in the background, such as peace, freedom and hope, are shaken as well and fade
 away. They come back when the person is in a good mood again, or when you choose an action.
@@ -74,7 +76,7 @@ Everything is in `site/config.json`; reload the page after a change.
 | `idle` | Life alone: `often` a sequence is picked, chance to `stay` with it, `seconds` per action; `afterChoice`: seconds until they go back to it after a button |
 | `moods` | Actions that can show each feeling; one is picked at random |
 | `temper` | Limits for the feelings, e.g. `{ "patience": 10 }`; see `site/js/temper.js` |
-| `stumble` | `shake`: how heavy a movement must be; `chance`: stumbling at a touch |
+| `stumble` | `shake`: how heavy a movement must be; `chance`: slipping at a touch; `shaken` and `touched`: sequences to choose from for each |
 | `balance` | `rest`: resting angle; `give`: how far pulling moves the bar; `reaction`: how much the person's movements shake it; `swing`, `damping`, `max` |
 | `humanity_watermarks` | Words in the background: how many are there `atOnce`, `opacity`, `size` in pixels (from, to), how many `words` fade into each other at one place (from, to), `seconds` per word, and for how many seconds they `shake` before they are gone |
 | `edge`, `figureHeight` | Place and size of the person, in pixels of the scale |

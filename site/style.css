@@ -26,9 +26,11 @@ button.waiting { opacity: .65; }
 #acts button { border-color: transparent; }
 #acts button.playing { border-color: currentColor; }
 button { white-space: nowrap; flex: none; }
+/* Slightly narrower buttons still fit on one line. */
+@media (max-width: 1330px) { button { padding: .5rem .6rem; } }
 /* Too narrow for one line: the buttons wrap. The scale keeps its size whatever the number
    of buttons, so the page may become longer than the screen. */
-@media (max-width: 1140px) {
+@media (max-width: 1190px) {
   body { height: auto; min-height: 100svh; }
   main { flex: none; height: max(55svh, 240px); }
   nav { flex-wrap: wrap; justify-content: center; gap: .35rem; padding: .35rem .5rem; overflow: visible; }

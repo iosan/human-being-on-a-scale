@@ -1612,5 +1612,116 @@
     "assets/human/13_faces/99_out/001.webp"
    ]
   }
+ ],
+ "14_slide": [
+  {
+   "act": null,
+   "frames": [
+    "assets/human/14_slide/00_in/001.webp",
+    "assets/human/14_slide/00_in/002.webp",
+    "assets/human/14_slide/00_in/003.webp",
+    "assets/human/14_slide/00_in/004.webp",
+    "assets/human/14_slide/00_in/005.webp",
+    "assets/human/14_slide/00_in/006.webp",
+    "assets/human/14_slide/00_in/007.webp"
+   ]
+  },
+  {
+   "act": "slip",
+   "frames": [
+    "assets/human/14_slide/01_act_slip/001.webp",
+    "assets/human/14_slide/01_act_slip/002.webp",
+    "assets/human/14_slide/01_act_slip/003.webp",
+    "assets/human/14_slide/01_act_slip/004.webp",
+    "assets/human/14_slide/01_act_slip/005.webp",
+    "assets/human/14_slide/01_act_slip/006.webp"
+   ]
+  },
+  {
+   "act": null,
+   "frames": [
+    "assets/human/14_slide/99_out/001.webp",
+    "assets/human/14_slide/99_out/002.webp",
+    "assets/human/14_slide/99_out/003.webp",
+    "assets/human/14_slide/99_out/004.webp",
+    "assets/human/14_slide/99_out/005.webp",
+    "assets/human/14_slide/99_out/006.webp",
+    "assets/human/14_slide/99_out/007.webp",
+    "assets/human/14_slide/99_out/008.webp",
+    "assets/human/14_slide/99_out/009.webp",
+    "assets/human/14_slide/99_out/010.webp",
+    "assets/human/14_slide/99_out/011.webp",
+    "assets/human/14_slide/99_out/012.webp",
+    "assets/human/14_slide/99_out/013.webp",
+    "assets/human/14_slide/99_out/014.webp",
+    "assets/human/14_slide/99_out/015.webp",
+    "assets/human/14_slide/99_out/016.webp",
+    "assets/human/14_slide/99_out/017.webp",
+    "assets/human/14_slide/99_out/018.webp",
+    "assets/human/14_slide/99_out/019.webp",
+    "assets/human/14_slide/99_out/020.webp",
+    "assets/human/14_slide/99_out/021.webp",
+    "assets/human/14_slide/99_out/022.webp",
+    "assets/human/14_slide/99_out/023.webp",
+    "assets/human/14_slide/99_out/024.webp",
+    "assets/human/14_slide/99_out/025.webp",
+    "assets/human/14_slide/99_out/026.webp",
+    "assets/human/14_slide/99_out/027.webp"
+   ]
+  }
+ ],
+ "15_trip": [
+  {
+   "act": null,
+   "frames": [
+    "assets/human/15_trip/00_in/001.webp",
+    "assets/human/15_trip/00_in/002.webp",
+    "assets/human/15_trip/00_in/003.webp",
+    "assets/human/15_trip/00_in/004.webp",
+    "assets/human/15_trip/00_in/005.webp",
+    "assets/human/15_trip/00_in/006.webp"
+   ]
+  },
+  {
+   "act": "trip",
+   "frames": [
+    "assets/human/15_trip/01_act_trip/001.webp",
+    "assets/human/15_trip/01_act_trip/002.webp",
+    "assets/human/15_trip/01_act_trip/003.webp",
+    "assets/human/15_trip/01_act_trip/004.webp",
+    "assets/human/15_trip/01_act_trip/005.webp"
+   ]
+  },
+  {
+   "act": null,
+   "frames": [
+    "assets/human/15_trip/99_out/001.webp",
+    "assets/human/15_trip/99_out/002.webp",
+    "assets/human/15_trip/99_out/003.webp",
+    "assets/human/15_trip/99_out/004.webp",
+    "assets/human/15_trip/99_out/005.webp",
+    "assets/human/15_trip/99_out/006.webp",
+    "assets/human/15_trip/99_out/007.webp",
+    "assets/human/15_trip/99_out/008.webp",
+    "assets/human/15_trip/99_out/009.webp",
+    "assets/human/15_trip/99_out/010.webp",
+    "assets/human/15_trip/99_out/011.webp",
+    "assets/human/15_trip/99_out/012.webp",
+    "assets/human/15_trip/99_out/013.webp",
+    "assets/human/15_trip/99_out/014.webp",
+    "assets/human/15_trip/99_out/015.webp",
+    "assets/human/15_trip/99_out/016.webp",
+    "assets/human/15_trip/99_out/017.webp",
+    "assets/human/15_trip/99_out/018.webp",
+    "assets/human/15_trip/99_out/019.webp",
+    "assets/human/15_trip/99_out/020.webp",
+    "assets/human/15_trip/99_out/021.webp",
+    "assets/human/15_trip/99_out/022.webp",
+    "assets/human/15_trip/99_out/023.webp",
+    "assets/human/15_trip/99_out/024.webp",
+    "assets/human/15_trip/99_out/025.webp",
+    "assets/human/15_trip/99_out/026.webp"
+   ]
+  }
  ]
 }

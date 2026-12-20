@@ -59,6 +59,7 @@ MIX, DANGLE, SIT, ANGRY, HAPPY, SAD, AFRAID, WONDER, ARGUE = (
     "human_set_04", "human_set_05_dangling", "human_set_06_sit_dowjn_stand_up",
     "human_set_07_angry", "human_set_08_happy", "human_set_09_sad",
     "human_set_10_afraid", "human_set_11_wondering", "human_set_12_arguing")
+SLIDE, TRIP = "human_set_14_slide_stumble", "human_set_15_other_stumble"
 
 
 
@@ -215,6 +216,16 @@ SEQUENCES = {
             "scared": face("scared", AFRAID, [2, 3], 2),
         },
         None,
+    ),
+    "14_slide": (
+        (SLIDE, r(2, 7)),
+        {"slip": (SLIDE, [8, 9, 10, 11, 10, 9])},
+        (SLIDE, r(13, 33) + [35, 38, 41, 43, 45]),  # 12 has a smudged mouth
+    ),
+    "15_trip": (
+        (TRIP, r(2, 6)),
+        {"trip": (TRIP, r(7, 11))},
+        (TRIP, r(12, 31) + [35, 38, 41, 43, 45]),
     ),
 }
 

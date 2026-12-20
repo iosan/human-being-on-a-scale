@@ -297,7 +297,7 @@ function express(mood) {
   const here = seated(player.name) && player.phase === 'act' && !player.queued
     && (mood === 'surprised' || Math.random() < 0.6)
     ? known.filter(([name]) => name === player.name) : [];
-  let options = here.length ? here : known.filter(([name]) => !seated(name));
+  let options = here.length ? here : known.filter(([name]) => mood === 'hiding' || !seated(name));
   if (options.length > 1) options = options.filter((o) => o.join() !== lastShown);
   if (!options.length) return;
   const option = options[Math.floor(Math.random() * options.length)];
@@ -341,34 +341,38 @@ function disturb() {
 }
 
 // ---- losing balance when the scale shakes ----
-let stumbling = null; // { since, lastShake } while the person has no balance
+let stumbling = null; // { sequence, since, lastShake } while the person has no balance
 let shakingFor = 0;
 let steadyUntil = 0;
 
 /** Returns true while the person is busy not falling off. */
 function balance(now, passed, touched) {
-  const s = { sequence: '12_balance', shake: 5, atLeast: 1.5, pause: 5, chance: 0.35, ...config.stumble };
-  if (!player.sequences[s.sequence]) return false;
+  const s = { shaken: ['12_balance'], touched: [], shake: 5, atLeast: 1.5, pause: 5, chance: 0.35, ...config.stumble };
   const pulled = scale.pulledTo !== null;
   const shaking = scale.shake > s.shake;
 
   if (!stumbling) {
+    if (feeling === 'hiding') return false; // nothing gets them out of there
     // Getting up or down shakes the scale too, but that is under control.
     shakingFor = shaking && player.phase === 'act' ? shakingFor + passed : 0;
     const unlucky = touched && !seated(player.name) && Math.random() < s.chance;
-    const heavy = pulled ? shaking || temper.jerked || unlucky : choiceLeft === 0 && shakingFor > 0.3;
-    if (!heavy || now < steadyUntil) return false;
+    const heavy = pulled ? shaking || temper.jerked : choiceLeft === 0 && shakingFor > 0.3;
+    if (!(heavy || unlucky) || now < steadyUntil) return false;
+    // One of several ways to lose balance, depending on the cause.
+    const options = (heavy ? s.shaken : s.touched).filter((name) => player.sequences[name]);
+    if (!options.length) return false;
+    const sequence = options[Math.floor(Math.random() * options.length)];
     temper.jerked = false;
     choiceLeft = 0;
-    stumbling = { since: null, lastShake: now };
-    if (seated(player.name)) player.request(s.sequence); // has to stand up first
-    else player.interrupt(s.sequence);
+    stumbling = { sequence, since: null, lastShake: now };
+    if (seated(player.name)) player.request(sequence); // has to stand up first
+    else player.interrupt(sequence);
     return true;
   }
 
   if (pulled && (shaking || temper.jerked)) stumbling.lastShake = now;
   temper.jerked = false;
-  if (player.name !== s.sequence || player.phase !== 'act') return true;
+  if (player.name !== stumbling.sequence || player.phase !== 'act') return true;
   stumbling.since ??= now;
   if (now - stumbling.since < s.atLeast || now - stumbling.lastShake < 0.6) return true;
   stumbling = null;

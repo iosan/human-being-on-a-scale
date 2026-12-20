@@ -4,6 +4,21 @@ All notable changes to this project are listed here. Versions follow
 [Semantic Versioning](https://semver.org): the first number changes when something stops
 working as before, the second for new features, the third for corrections.
 
+## [1.3.0] - 2026-12-20
+
+### Added
+
+- Two new sequences, "Slide" and "Trip". Touching the right pan can make someone standing
+  slip or trip, and rocking it makes them stumble or trip.
+- Touched five times in a row, the person ducks and covers until they are left alone.
+
+### Changed
+
+- Touching the right pan three times in a row makes the person angry even if it is only
+  tapped, and they have more ways to be angry and to argue.
+- In `config.json`, `stumble` has the lists `shaken` and `touched` instead of `sequence`.
+- The buttons are a little narrower on medium-sized windows, so they still fit on one line.
+
 ## [1.2.0] - 2026-12-20
 
 ### Changed
@@ -58,6 +73,7 @@ First version.
 - An action chosen right after letting go of the pan is no longer replaced by a random one.
 - Touching the pan gently while the scale still sways no longer makes the person stumble.
 
+[1.3.0]: https://github.com/iosan/human-being-on-a-scale/releases/tag/v1.3.0
 [1.2.0]: https://github.com/iosan/human-being-on-a-scale/releases/tag/v1.2.0
 [1.1.1]: https://github.com/iosan/human-being-on-a-scale/releases/tag/v1.1.1
 [1.1.0]: https://github.com/iosan/human-being-on-a-scale/releases/tag/v1.1.0

@@ -32,6 +32,7 @@ test('every frame in the manifest exists', () => {
 test('every action named in config.json exists', () => {
   const used = [
     ...Object.values(config.moods).flat(),
+    ...[...config.stumble.shaken, ...config.stumble.touched].map((name) => [name]),
     ...Object.entries(config.idle.play).flatMap(([name, o]) => (o.acts ?? []).map((act) => [name, act])),
   ];
   for (const [name, act] of used) {
@@ -75,4 +76,18 @@ test('a held pull surprises, saddens, then angers; letting go calms', () => {
     if (mood) moods.push(mood);
   }
   assert.deepEqual(moods, ['surprised', 'sad', 'angry', 'calm']);
+});
+
+test('touched again and again, they get angry and then take cover', () => {
+  const temper = new Temper();
+  const touch = (now) => {
+    temper.grab(now);
+    const mood = temper.update(now + 0.02, 0); // only a tap
+    temper.release(now + 0.1);
+    return mood;
+  };
+  assert.deepEqual([0, 1, 2, 3, 4, 5].map(touch), [null, null, 'angry', 'angry', 'hiding', 'hiding']);
+  assert.equal(temper.update(12, 0), null, 'still under cover');
+  assert.equal(temper.update(15, 0), 'calm');
+  assert.equal(touch(60), null, 'long forgotten');
 });

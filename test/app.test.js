@@ -32,8 +32,8 @@ const prepare = `(${() => {
     const config = await response.json();
     config.idle.afterChoice = 6;
     config.idle.seconds = [0.2, 0.5];
-    config.temper = { surprise: 1.5, patience: 3, calmAfter: 0.8 };
-    config.stumble = { ...config.stumble, chance: 0, pause: 0.5, atLeast: 0.5 };
+    config.temper = { surprise: 1.5, patience: 3, calmAfter: 0.8, within: 4, hide: 5 }; // forgotten before the next test
+    config.stumble = { ...config.stumble, chance: location.hash === '#slip' ? 1 : 0, pause: 0.5, atLeast: 0.5 };
     return new Response(JSON.stringify(config));
   };
 }})()`;
@@ -122,7 +122,7 @@ after(async () => {
 });
 
 test('starts on their own, with a button for every sequence', options, async () => {
-  assert.equal(await run(`document.querySelectorAll('#controls button').length`), 14);
+  assert.equal(await run(`document.querySelectorAll('#controls button').length`), 16);
   assert.equal(await run(`document.getElementById('message').textContent`), '');
   assert.equal(await pressed(), 'On their own');
   assert.match(await run(`document.getElementById('acts').textContent`), /Pull the right pan/);
@@ -223,14 +223,42 @@ test('rocking the pan costs them their balance until it stops', options, async (
   await doingUntil(/^03_happy\/(?!intro)/);
   await forget();
   await grabPan();
-  for (let i = 0; i < 12 && !/^12_balance/.test(await doing()); i++) {
+  for (let i = 0; i < 12 && !/^(12_balance|15_trip)/.test(await doing()); i++) {
     await move(0, i % 2 ? -70 : 70);
     await sleep(200);
   }
-  await did(/^12_balance\/stumble$/);
+  await did(/^(12_balance\/stumble|15_trip\/trip)$/);
   await release();
-  await did(/^12_balance\/outro$/);
-  await until(async () => !/^12_balance/.test(await doing()), 'recovered');
+  await did(/^(12_balance|15_trip)\/outro$/);
+  await until(async () => !/^(12_balance|15_trip)/.test(await doing()), 'recovered');
+});
+
+test('a gentle touch can make someone standing slip', options, async () => {
+  await open('#slip');
+  await click('Stand');
+  await doingUntil(/^01_stand/);
+  await forget();
+  await grabPan();
+  await pullSlowly(24);
+  await did(/^(14_slide\/slip|15_trip\/trip)$/);
+  await release();
+  await did(/^(14_slide|15_trip)\/outro$/);
+  await until(async () => !/^(14_slide|15_trip)/.test(await doing()), 'recovered');
+  assert.ok(!(await run('past')).some((a) => a.startsWith('12_balance')), 'slipping is not stumbling');
+  await open();
+});
+
+test('touched again and again, they argue and then duck and cover', options, async () => {
+  await sleep(4000); // earlier touches are forgotten
+  await click('Stand');
+  await doingUntil(/^01_stand/);
+  const tap = async () => { await grabPan(); await sleep(80); await release(); await sleep(150); };
+  for (let i = 0; i < 3; i++) await tap();
+  const angry = await run(`fetch('config.json').then((r) => r.json()).then((c) => c.moods.angry.map((m) => m[0]))`);
+  assert.ok(angry.includes(await run('player.target.name')));
+  for (let i = 0; i < 2; i++) await tap();
+  await doingUntil(/^07_hide\/cower$/);
+  await doingUntil(/^(01_stand|02_sit|03_happy|13_faces)\//, 15000);
 });
 
 test('someone sitting stands up before stumbling', options, async () => {
@@ -238,11 +266,11 @@ test('someone sitting stands up before stumbling', options, async () => {
   await forget();
   await grabPan();
   await move(0, 90);
-  await did(/^12_balance\/stumble$/);
+  await did(/^(12_balance\/stumble|15_trip\/trip)$/);
   const past = await run('past');
-  assert.ok(past.indexOf('02_sit/outro') >= 0 && past.indexOf('02_sit/outro') < past.indexOf('12_balance/stumble'), past.join(' > '));
+  assert.ok(past.indexOf('02_sit/outro') >= 0 && past.indexOf('02_sit/outro') < past.findIndex((a) => /^(12_balance\/stumble|15_trip\/trip)$/.test(a)), past.join(' > '));
   await release();
-  await until(async () => !/^12_balance/.test(await doing()), 'recovered');
+  await until(async () => !/^(12_balance|15_trip)/.test(await doing()), 'recovered');
 });
 
 test('the arrow keys pull as well, until released', options, async () => {
