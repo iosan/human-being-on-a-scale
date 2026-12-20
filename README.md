@@ -50,7 +50,7 @@ site/            the website; this folder is all a web host needs
   config.json      all settings
   manifest.json    list of frames (generated)
   assets/          cut images (generated)
-art/             original drawings
+art/             original images, generated with Google Gemini
 tools/           Python scripts that cut art/ into site/assets/
 test/            tests, run with "npm test"
 server.js        local server for development
@@ -134,3 +134,9 @@ The site consists of static files only, so any web server will do. Node.js, Pyth
 With **Apache** or ordinary web space, copying the files into the web folder (often
 `/var/www/html` or `htdocs`) is enough. A subfolder such as `example.com/scale/` works
 too, because all paths are relative.
+
+## Credits
+
+All images (the person, the faces and the scale) were generated with Google Gemini. The
+scripts in `tools/` cut them into frames and moving parts, level the figures and combine
+faces with bodies.
