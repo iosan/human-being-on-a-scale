@@ -5,7 +5,10 @@ body {
   background: #bcc6c3; color: #1d2927;
   font: 16px/1.4 "Segoe UI", system-ui, sans-serif;
 }
-main { flex: 1; min-height: 0; position: relative; }
+main { flex: 1; min-height: 0; position: relative; overflow: hidden; }
+#humanity_watermarks { position: absolute; inset: 0 0 42% 0; color: #fff; pointer-events: none; user-select: none; }
+#humanity_watermarks div { position: absolute; display: grid; place-items: center; will-change: transform; }
+#humanity_watermarks span { grid-area: 1 / 1; white-space: nowrap; line-height: 1.2; opacity: 0; }
 #stage { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
 #message { position: absolute; inset: 0; margin: auto; height: fit-content; text-align: center; padding: 1rem; }
 #message:empty { display: none; }
@@ -23,6 +26,14 @@ button.waiting { opacity: .65; }
 #acts button { border-color: transparent; }
 #acts button.playing { border-color: currentColor; }
 button { white-space: nowrap; flex: none; }
+/* Too narrow for one line: the buttons wrap. The scale keeps its size whatever the number
+   of buttons, so the page may become longer than the screen. */
+@media (max-width: 1140px) {
+  body { height: auto; min-height: 100svh; }
+  main { flex: none; height: max(55svh, 240px); }
+  nav { flex-wrap: wrap; justify-content: center; gap: .35rem; padding: .35rem .5rem; overflow: visible; }
+  button { padding: .4rem .6rem; }
+}
 #calibrate {
   position: fixed; top: 1rem; right: 1rem; width: 17rem; padding: 1rem;
   display: grid; gap: .4rem; background: #fff; border: 1px solid #1d2927; font-size: .875rem;

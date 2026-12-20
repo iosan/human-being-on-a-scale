@@ -37,6 +37,9 @@ How the person takes the pulling:
 - **very hard:** afraid
 - **rocking or jerking:** they stumble until it stops; any touch may do that too
 
+The words in the background, such as peace, freedom and hope, are shaken as well and fade
+away. They come back when the person is in a good mood again.
+
 A few seconds after you let go, it is forgiven. Every action starts and ends standing, so
 someone sitting always stands up first.
 
@@ -50,6 +53,8 @@ site/            the website; this folder is all a web host needs
   js/temper.js     how pulling changes the mood
   js/scale.js      the swinging scale
   js/loader.js     loads the images, a few at a time
+  js/humanity_watermarks.js    the words drifting in the background
+  humanity_watermarks.json     these words in 18 languages
   config.json      all settings
   manifest.json    list of frames (generated)
   assets/          cut images (generated)
@@ -71,6 +76,7 @@ Everything is in `site/config.json`; reload the page after a change.
 | `temper` | Limits for the feelings, e.g. `{ "patience": 10 }`; see `site/js/temper.js` |
 | `stumble` | `shake`: how heavy a movement must be; `chance`: stumbling at a touch |
 | `balance` | `rest`: resting angle; `give`: how far pulling moves the bar; `reaction`: how much the person's movements shake it; `swing`, `damping`, `max` |
+| `humanity_watermarks` | Words in the background: how many are there `atOnce`, `opacity`, `size` in pixels (from, to), how many `words` fade into each other at one place (from, to), `seconds` per word, and for how many seconds they `shake` before they are gone |
 | `edge`, `figureHeight` | Place and size of the person, in pixels of the scale |
 | `frameAnchor` | Point in a frame that sits on the pan's edge (0 to 1) |
 | `seated` | Sequences that are not standing |

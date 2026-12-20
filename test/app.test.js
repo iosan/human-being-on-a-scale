@@ -298,6 +298,75 @@ test('says so when saving fails', options, async () => {
   await until(() => run(`/Not saved/.test(document.getElementById('values').textContent)`), 'note');
 });
 
+test('words of humanity drift behind the scale, inside their area', options, async () => {
+  await open();
+  await until(() => run(`document.querySelectorAll('#humanity_watermarks div').length >= 5`), 'watermarks');
+  const seen = await run(`(() => {
+    const root = document.getElementById('humanity_watermarks');
+    const stage = document.getElementById('stage');
+    return {
+      hidden: root.getAttribute('aria-hidden'),
+      behind: !!(root.compareDocumentPosition(stage) & Node.DOCUMENT_POSITION_FOLLOWING),
+      mouse: getComputedStyle(root).pointerEvents,
+      moving: root.getAnimations({ subtree: true }).some((a) => a.effect.getKeyframes()[0].transform),
+      cut: [...root.children].filter((d) => d.offsetLeft < 0 || d.offsetTop < 0
+        || d.offsetLeft + d.offsetWidth > root.clientWidth || d.offsetTop + d.offsetHeight > root.clientHeight).length,
+    };
+  })()`);
+  assert.deepEqual(seen, { hidden: 'true', behind: true, mouse: 'none', moving: true, cut: 0 });
+
+  // When the last word has faded, another group takes over.
+  await run(`(() => {
+    const root = document.getElementById('humanity_watermarks');
+    window.first = root.firstElementChild;
+    for (const a of first.getAnimations({ subtree: true })) a.finish();
+  })()`);
+  await until(() => run(`!first.isConnected && document.querySelectorAll('#humanity_watermarks div').length >= 5`), 'next words');
+});
+
+test('pulling shakes the words off until the person is happy again', options, async () => {
+  const words = () => run(`document.querySelectorAll('#humanity_watermarks div').length`);
+  await click('On their own');
+  await until(async () => await words() > 1, 'words');
+  await grabPan();
+  await pullSlowly(24);
+  await until(() => run(`document.getElementById('humanity_watermarks').getAnimations({ subtree: true })
+    .some((a) => a.effect.composite === 'add')`), 'shaking');
+  await until(async () => await words() === 0, 'words gone');
+  await sleep(1500);
+  assert.equal(await words(), 0, 'gone as long as the pan is pulled');
+  await release();
+  const now = await until(() => run(`document.querySelectorAll('#humanity_watermarks div').length
+    && player.name + '/' + (player.phase === 'act' ? player.sequence.acts[player.act].name : player.phase)`), 'words back');
+  assert.doesNotMatch(now, /^(04|05|06|07|09|10|11|12)_|surprised|sad|worr|angry|scared|cry/);
+});
+
+test('on a phone the buttons wrap and the scale keeps its size', options, async () => {
+  await browser.send('Emulation.setDeviceMetricsOverride', { width: 390, height: 800, deviceScaleFactor: 1, mobile: true });
+  try {
+    await open();
+    const heights = new Set();
+    for (const name of ['Sit', 'Faces']) {
+      await click(name);
+      await until(async () => await pressed() === name, `${name} pressed`);
+      const seen = await run(`({
+        outside: [...document.querySelectorAll('nav button')].filter((b) => {
+          const r = b.getBoundingClientRect();
+          return r.left < 0 || r.right > innerWidth;
+        }).length,
+        sideways: document.documentElement.scrollWidth > innerWidth,
+        height: document.getElementById('stage').clientHeight,
+      })`);
+      assert.equal(seen.outside, 0);
+      assert.equal(seen.sideways, false);
+      heights.add(seen.height);
+    }
+    assert.equal(heights.size, 1);
+  } finally {
+    await browser.send('Emulation.clearDeviceMetricsOverride');
+  }
+});
+
 test('with reduced motion nothing moves on its own', options, async () => {
   await browser.send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'reduce' }] });
   await open('#calm');

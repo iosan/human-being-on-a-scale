@@ -4,6 +4,19 @@ All notable changes to this project are listed here. Versions follow
 [Semantic Versioning](https://semver.org): the first number changes when something stops
 working as before, the second for new features, the third for corrections.
 
+## [1.1.0] - 2026-12-20
+
+### Added
+
+- Humanity watermarks: peace, freedom, humanity, equality, individuality, faith, hope,
+  freedom of thought, integrity, diversity and fraternity drift through the background and fade into each other,
+  in 18 languages and changing fonts and sizes. Pulling the right pan shakes them off; they
+  return when the person is in a good mood again.
+
+### Changed
+
+- On narrow screens the buttons wrap instead of scrolling sideways.
+
 ## [1.0.0] - 2026-12-20
 
 First version.
@@ -29,4 +42,5 @@ First version.
 - An action chosen right after letting go of the pan is no longer replaced by a random one.
 - Touching the pan gently while the scale still sways no longer makes the person stumble.
 
+[1.1.0]: https://github.com/iosan/human-being-on-a-scale/releases/tag/v1.1.0
 [1.0.0]: https://github.com/iosan/human-being-on-a-scale/releases/tag/v1.0.0

@@ -61,6 +61,7 @@
       ["06_afraid"]
     ]
   },
+  "humanity_watermarks": { "atOnce": 6, "opacity": 0.45, "size": [26, 84], "words": [2, 4], "seconds": 4.5, "shake": 1.8 },
   "start": "01_stand",
   "frameAnchor": {
     "x": 0.5,

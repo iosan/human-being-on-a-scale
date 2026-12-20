@@ -3,6 +3,7 @@ import { Loader } from './loader.js';
 import { Player } from './player.js';
 import { Scale } from './scale.js';
 import { Temper } from './temper.js';
+import { HumanityWatermarks } from './humanity_watermarks.js';
 
 const $ = (id) => document.getElementById(id);
 const canvas = $('stage');
@@ -110,6 +111,7 @@ function tick(now) {
   }
   scale.step(passed / 1000);
   react(passed / 1000);
+  disturb();
   live(passed / 1000);
   draw();
   updateControls();
@@ -319,6 +321,22 @@ function react(passed) {
   else if (mood || (feeling && now > changeAt && !player.queued)) express(feeling);
 }
 
+// ---- humanity watermarks ----
+let watermarks; // missing until loaded
+
+const unhappy = () => {
+  const act = player.phase === 'act' ? player.sequence.acts[player.act].name : null;
+  return Object.values(config.moods ?? {}).flat()
+    .some(([name, only]) => name === player.name && (!act || !only || only === act));
+};
+
+/** Pulling the pan shakes the words off; they return once the person is in a good mood again. */
+function disturb() {
+  if (!watermarks) return;
+  if (feeling) watermarks.shakeOff();
+  else if (!temper.held && !stumbling && !unhappy()) watermarks.start();
+}
+
 // ---- losing balance when the scale shakes ----
 let stumbling = null; // { since, lastShake } while the person has no balance
 let shakingFor = 0;
@@ -415,6 +433,15 @@ async function main() {
   config.sequences ??= {};
   document.title = config.title;
   document.body.style.background = config.background;
+
+  // Only decoration: the site works without it.
+  getJson('humanity_watermarks.json')
+    .then((texts) => {
+      watermarks = new HumanityWatermarks(
+        $('humanity_watermarks'), texts, { ...config.humanity_watermarks, still: calm.matches },
+      );
+    })
+    .catch(console.error);
 
   const names = Object.keys(manifest);
   if (!names.length) throw new Error('No frames found in assets/human.');
