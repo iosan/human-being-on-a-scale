@@ -330,11 +330,14 @@ const unhappy = () => {
     .some(([name, only]) => name === player.name && (!act || !only || only === act));
 };
 
-/** Pulling the pan shakes the words off; they return once the person is in a good mood again. */
+/**
+ * Pulling the pan shakes the words off. They return once the person is in a good mood
+ * again, or when the user chooses an action, whatever its mood: then it is only played.
+ */
 function disturb() {
   if (!watermarks) return;
   if (feeling) watermarks.shakeOff();
-  else if (!temper.held && !stumbling && !unhappy()) watermarks.start();
+  else if (!temper.held && !stumbling && (choiceLeft > 0 || !unhappy())) watermarks.start();
 }
 
 // ---- losing balance when the scale shakes ----

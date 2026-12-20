@@ -341,6 +341,17 @@ test('pulling shakes the words off until the person is happy again', options, as
   assert.doesNotMatch(now, /^(04|05|06|07|09|10|11|12)_|surprised|sad|worr|angry|scared|cry/);
 });
 
+test('choosing an action brings the words back, even an unhappy one', options, async () => {
+  const words = () => run(`document.querySelectorAll('#humanity_watermarks div').length`);
+  await until(async () => await words() > 0, 'words');
+  await key('keydown', 'ArrowDown');
+  await until(async () => await words() === 0, 'words gone');
+  await key('keyup', 'ArrowDown');
+  await click('Afraid');
+  await until(async () => await words() > 0, 'words back', 4000);
+  assert.equal(await run('player.target.name'), '06_afraid');
+});
+
 test('on a phone the buttons wrap and the scale keeps its size', options, async () => {
   await browser.send('Emulation.setDeviceMetricsOverride', { width: 390, height: 800, deviceScaleFactor: 1, mobile: true });
   try {

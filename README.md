@@ -38,7 +38,7 @@ How the person takes the pulling:
 - **rocking or jerking:** they stumble until it stops; any touch may do that too
 
 The words in the background, such as peace, freedom and hope, are shaken as well and fade
-away. They come back when the person is in a good mood again.
+away. They come back when the person is in a good mood again, or when you choose an action.
 
 A few seconds after you let go, it is forgiven. Every action starts and ends standing, so
 someone sitting always stands up first.
