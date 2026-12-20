@@ -60,6 +60,13 @@ const click = (text, row) => run(`${button(text, row)}.click()`);
 const pressed = (row = 'controls') => run(`document.querySelector('#${row} [aria-pressed=true]')?.textContent`);
 const doing = () => run(`player.name + '/' + (player.phase === 'act' ? player.sequence.acts[player.act].name : player.phase)`);
 const doingUntil = (pattern, timeout) => until(async () => pattern.test(await doing()), `${pattern}`, timeout);
+/** They may be sitting already and be busy with something else, so ask for one action. */
+const sitDown = async () => {
+  await click('Sit');
+  await until(async () => await pressed() === 'Sit', 'Sit pressed');
+  await click('Look left', 'acts');
+  await doingUntil(/^02_sit\/look_left$/);
+};
 const forget = () => run('past.length = 0');
 const did = (pattern) => until(async () => (await run('past')).some((a) => pattern.test(a)), `did ${pattern}`);
 const key = (type, name, more = '') => run(`dispatchEvent(new KeyboardEvent('${type}', { key: '${name}', cancelable: true, ${more} }))`);
@@ -170,8 +177,7 @@ test('after a while they go back to their own life', options, async () => {
 });
 
 test('a gentle pull: surprised, then unhappy, calm again after letting go', options, async () => {
-  await click('Sit');
-  await doingUntil(/^02_sit\/look/);
+  await sitDown();
   await forget();
   await grabPan();
   assert.equal(await run(`document.getElementById('stage').style.cursor`), 'grabbing');
@@ -228,8 +234,7 @@ test('rocking the pan costs them their balance until it stops', options, async (
 });
 
 test('someone sitting stands up before stumbling', options, async () => {
-  await click('Sit');
-  await doingUntil(/^02_sit\/look/);
+  await sitDown();
   await forget();
   await grabPan();
   await move(0, 90);
