@@ -1,0 +1,1616 @@
+{
+ "01_stand": [
+  {
+   "act": null,
+   "frames": [
+    "assets/human/01_stand/00_in/001.webp"
+   ]
+  }
+ ],
+ "02_sit": [
+  {
+   "act": null,
+   "frames": [
+    "assets/human/02_sit/00_in/001.webp",
+    "assets/human/02_sit/00_in/002.webp",
+    "assets/human/02_sit/00_in/003.webp",
+    "assets/human/02_sit/00_in/004.webp",
+    "assets/human/02_sit/00_in/005.webp",
+    "assets/human/02_sit/00_in/006.webp",
+    "assets/human/02_sit/00_in/007.webp",
+    "assets/human/02_sit/00_in/008.webp",
+    "assets/human/02_sit/00_in/009.webp",
+    "assets/human/02_sit/00_in/010.webp",
+    "assets/human/02_sit/00_in/011.webp",
+    "assets/human/02_sit/00_in/012.webp"
+   ]
+  },
+  {
+   "act": "look_left",
+   "frames": [
+    "assets/human/02_sit/01_act_look_left/001.webp",
+    "assets/human/02_sit/01_act_look_left/002.webp",
+    "assets/human/02_sit/01_act_look_left/003.webp",
+    "assets/human/02_sit/01_act_look_left/004.webp",
+    "assets/human/02_sit/01_act_look_left/005.webp",
+    "assets/human/02_sit/01_act_look_left/006.webp",
+    "assets/human/02_sit/01_act_look_left/007.webp",
+    "assets/human/02_sit/01_act_look_left/008.webp",
+    "assets/human/02_sit/01_act_look_left/009.webp",
+    "assets/human/02_sit/01_act_look_left/010.webp",
+    "assets/human/02_sit/01_act_look_left/011.webp",
+    "assets/human/02_sit/01_act_look_left/012.webp",
+    "assets/human/02_sit/01_act_look_left/013.webp",
+    "assets/human/02_sit/01_act_look_left/014.webp",
+    "assets/human/02_sit/01_act_look_left/015.webp",
+    "assets/human/02_sit/01_act_look_left/016.webp"
+   ]
+  },
+  {
+   "act": "lean",
+   "frames": [
+    "assets/human/02_sit/02_act_lean/001_x2.webp",
+    "assets/human/02_sit/02_act_lean/001_x2.webp",
+    "assets/human/02_sit/02_act_lean/002_x2.webp",
+    "assets/human/02_sit/02_act_lean/002_x2.webp",
+    "assets/human/02_sit/02_act_lean/003_x2.webp",
+    "assets/human/02_sit/02_act_lean/003_x2.webp",
+    "assets/human/02_sit/02_act_lean/004_x2.webp",
+    "assets/human/02_sit/02_act_lean/004_x2.webp",
+    "assets/human/02_sit/02_act_lean/005_x2.webp",
+    "assets/human/02_sit/02_act_lean/005_x2.webp"
+   ]
+  },
+  {
+   "act": "look_right",
+   "frames": [
+    "assets/human/02_sit/03_act_look_right/001.webp",
+    "assets/human/02_sit/03_act_look_right/002.webp",
+    "assets/human/02_sit/03_act_look_right/003.webp",
+    "assets/human/02_sit/03_act_look_right/004.webp",
+    "assets/human/02_sit/03_act_look_right/005.webp",
+    "assets/human/02_sit/03_act_look_right/006.webp",
+    "assets/human/02_sit/03_act_look_right/007.webp",
+    "assets/human/02_sit/03_act_look_right/008.webp",
+    "assets/human/02_sit/03_act_look_right/009.webp",
+    "assets/human/02_sit/03_act_look_right/010.webp",
+    "assets/human/02_sit/03_act_look_right/011.webp",
+    "assets/human/02_sit/03_act_look_right/012.webp",
+    "assets/human/02_sit/03_act_look_right/013.webp",
+    "assets/human/02_sit/03_act_look_right/014.webp"
+   ]
+  },
+  {
+   "act": "dream",
+   "frames": [
+    "assets/human/02_sit/04_act_dream/001_x2.webp",
+    "assets/human/02_sit/04_act_dream/001_x2.webp",
+    "assets/human/02_sit/04_act_dream/002_x2.webp",
+    "assets/human/02_sit/04_act_dream/002_x2.webp",
+    "assets/human/02_sit/04_act_dream/003_x2.webp",
+    "assets/human/02_sit/04_act_dream/003_x2.webp",
+    "assets/human/02_sit/04_act_dream/004_x2.webp",
+    "assets/human/02_sit/04_act_dream/004_x2.webp",
+    "assets/human/02_sit/04_act_dream/005_x2.webp",
+    "assets/human/02_sit/04_act_dream/005_x2.webp",
+    "assets/human/02_sit/04_act_dream/006_x2.webp",
+    "assets/human/02_sit/04_act_dream/006_x2.webp",
+    "assets/human/02_sit/04_act_dream/007_x2.webp",
+    "assets/human/02_sit/04_act_dream/007_x2.webp",
+    "assets/human/02_sit/04_act_dream/008_x2.webp",
+    "assets/human/02_sit/04_act_dream/008_x2.webp",
+    "assets/human/02_sit/04_act_dream/009_x2.webp",
+    "assets/human/02_sit/04_act_dream/009_x2.webp",
+    "assets/human/02_sit/04_act_dream/010_x2.webp",
+    "assets/human/02_sit/04_act_dream/010_x2.webp",
+    "assets/human/02_sit/04_act_dream/011_x2.webp",
+    "assets/human/02_sit/04_act_dream/011_x2.webp",
+    "assets/human/02_sit/04_act_dream/012_x2.webp",
+    "assets/human/02_sit/04_act_dream/012_x2.webp",
+    "assets/human/02_sit/04_act_dream/013_x2.webp",
+    "assets/human/02_sit/04_act_dream/013_x2.webp"
+   ]
+  },
+  {
+   "act": "swing_legs",
+   "frames": [
+    "assets/human/02_sit/05_act_swing_legs/001.webp",
+    "assets/human/02_sit/05_act_swing_legs/002.webp",
+    "assets/human/02_sit/05_act_swing_legs/003.webp",
+    "assets/human/02_sit/05_act_swing_legs/004.webp",
+    "assets/human/02_sit/05_act_swing_legs/005.webp",
+    "assets/human/02_sit/05_act_swing_legs/006.webp",
+    "assets/human/02_sit/05_act_swing_legs/007.webp",
+    "assets/human/02_sit/05_act_swing_legs/008.webp",
+    "assets/human/02_sit/05_act_swing_legs/009.webp",
+    "assets/human/02_sit/05_act_swing_legs/010.webp",
+    "assets/human/02_sit/05_act_swing_legs/011.webp",
+    "assets/human/02_sit/05_act_swing_legs/012.webp",
+    "assets/human/02_sit/05_act_swing_legs/013.webp",
+    "assets/human/02_sit/05_act_swing_legs/014.webp"
+   ]
+  },
+  {
+   "act": "worry",
+   "frames": [
+    "assets/human/02_sit/06_act_worry/001_x3.webp",
+    "assets/human/02_sit/06_act_worry/001_x3.webp",
+    "assets/human/02_sit/06_act_worry/001_x3.webp",
+    "assets/human/02_sit/06_act_worry/002_x3.webp",
+    "assets/human/02_sit/06_act_worry/002_x3.webp",
+    "assets/human/02_sit/06_act_worry/002_x3.webp",
+    "assets/human/02_sit/06_act_worry/003_x3.webp",
+    "assets/human/02_sit/06_act_worry/003_x3.webp",
+    "assets/human/02_sit/06_act_worry/003_x3.webp",
+    "assets/human/02_sit/06_act_worry/004_x3.webp",
+    "assets/human/02_sit/06_act_worry/004_x3.webp",
+    "assets/human/02_sit/06_act_worry/004_x3.webp"
+   ]
+  },
+  {
+   "act": "smile",
+   "frames": [
+    "assets/human/02_sit/07_act_smile/001_x3.webp",
+    "assets/human/02_sit/07_act_smile/001_x3.webp",
+    "assets/human/02_sit/07_act_smile/001_x3.webp",
+    "assets/human/02_sit/07_act_smile/002_x3.webp",
+    "assets/human/02_sit/07_act_smile/002_x3.webp",
+    "assets/human/02_sit/07_act_smile/002_x3.webp",
+    "assets/human/02_sit/07_act_smile/003_x3.webp",
+    "assets/human/02_sit/07_act_smile/003_x3.webp",
+    "assets/human/02_sit/07_act_smile/003_x3.webp",
+    "assets/human/02_sit/07_act_smile/004_x3.webp",
+    "assets/human/02_sit/07_act_smile/004_x3.webp",
+    "assets/human/02_sit/07_act_smile/004_x3.webp",
+    "assets/human/02_sit/07_act_smile/005_x3.webp",
+    "assets/human/02_sit/07_act_smile/005_x3.webp",
+    "assets/human/02_sit/07_act_smile/005_x3.webp",
+    "assets/human/02_sit/07_act_smile/006_x3.webp",
+    "assets/human/02_sit/07_act_smile/006_x3.webp",
+    "assets/human/02_sit/07_act_smile/006_x3.webp",
+    "assets/human/02_sit/07_act_smile/007_x3.webp",
+    "assets/human/02_sit/07_act_smile/007_x3.webp",
+    "assets/human/02_sit/07_act_smile/007_x3.webp",
+    "assets/human/02_sit/07_act_smile/008_x3.webp",
+    "assets/human/02_sit/07_act_smile/008_x3.webp",
+    "assets/human/02_sit/07_act_smile/008_x3.webp"
+   ]
+  },
+  {
+   "act": "calm",
+   "frames": [
+    "assets/human/02_sit/08_act_calm/001_x6.webp",
+    "assets/human/02_sit/08_act_calm/001_x6.webp",
+    "assets/human/02_sit/08_act_calm/001_x6.webp",
+    "assets/human/02_sit/08_act_calm/001_x6.webp",
+    "assets/human/02_sit/08_act_calm/001_x6.webp",
+    "assets/human/02_sit/08_act_calm/001_x6.webp",
+    "assets/human/02_sit/08_act_calm/002_x6.webp",
+    "assets/human/02_sit/08_act_calm/002_x6.webp",
+    "assets/human/02_sit/08_act_calm/002_x6.webp",
+    "assets/human/02_sit/08_act_calm/002_x6.webp",
+    "assets/human/02_sit/08_act_calm/002_x6.webp",
+    "assets/human/02_sit/08_act_calm/002_x6.webp",
+    "assets/human/02_sit/08_act_calm/003_x6.webp",
+    "assets/human/02_sit/08_act_calm/003_x6.webp",
+    "assets/human/02_sit/08_act_calm/003_x6.webp",
+    "assets/human/02_sit/08_act_calm/003_x6.webp",
+    "assets/human/02_sit/08_act_calm/003_x6.webp",
+    "assets/human/02_sit/08_act_calm/003_x6.webp",
+    "assets/human/02_sit/08_act_calm/004_x6.webp",
+    "assets/human/02_sit/08_act_calm/004_x6.webp",
+    "assets/human/02_sit/08_act_calm/004_x6.webp",
+    "assets/human/02_sit/08_act_calm/004_x6.webp",
+    "assets/human/02_sit/08_act_calm/004_x6.webp",
+    "assets/human/02_sit/08_act_calm/004_x6.webp"
+   ]
+  },
+  {
+   "act": "proud",
+   "frames": [
+    "assets/human/02_sit/09_act_proud/001_x3.webp",
+    "assets/human/02_sit/09_act_proud/001_x3.webp",
+    "assets/human/02_sit/09_act_proud/001_x3.webp",
+    "assets/human/02_sit/09_act_proud/002_x3.webp",
+    "assets/human/02_sit/09_act_proud/002_x3.webp",
+    "assets/human/02_sit/09_act_proud/002_x3.webp",
+    "assets/human/02_sit/09_act_proud/003_x3.webp",
+    "assets/human/02_sit/09_act_proud/003_x3.webp",
+    "assets/human/02_sit/09_act_proud/003_x3.webp",
+    "assets/human/02_sit/09_act_proud/004_x3.webp",
+    "assets/human/02_sit/09_act_proud/004_x3.webp",
+    "assets/human/02_sit/09_act_proud/004_x3.webp",
+    "assets/human/02_sit/09_act_proud/005_x3.webp",
+    "assets/human/02_sit/09_act_proud/005_x3.webp",
+    "assets/human/02_sit/09_act_proud/005_x3.webp",
+    "assets/human/02_sit/09_act_proud/006_x3.webp",
+    "assets/human/02_sit/09_act_proud/006_x3.webp",
+    "assets/human/02_sit/09_act_proud/006_x3.webp",
+    "assets/human/02_sit/09_act_proud/007_x3.webp",
+    "assets/human/02_sit/09_act_proud/007_x3.webp",
+    "assets/human/02_sit/09_act_proud/007_x3.webp",
+    "assets/human/02_sit/09_act_proud/008_x3.webp",
+    "assets/human/02_sit/09_act_proud/008_x3.webp",
+    "assets/human/02_sit/09_act_proud/008_x3.webp"
+   ]
+  },
+  {
+   "act": "shy",
+   "frames": [
+    "assets/human/02_sit/10_act_shy/001_x3.webp",
+    "assets/human/02_sit/10_act_shy/001_x3.webp",
+    "assets/human/02_sit/10_act_shy/001_x3.webp",
+    "assets/human/02_sit/10_act_shy/002_x3.webp",
+    "assets/human/02_sit/10_act_shy/002_x3.webp",
+    "assets/human/02_sit/10_act_shy/002_x3.webp",
+    "assets/human/02_sit/10_act_shy/003_x3.webp",
+    "assets/human/02_sit/10_act_shy/003_x3.webp",
+    "assets/human/02_sit/10_act_shy/003_x3.webp",
+    "assets/human/02_sit/10_act_shy/004_x3.webp",
+    "assets/human/02_sit/10_act_shy/004_x3.webp",
+    "assets/human/02_sit/10_act_shy/004_x3.webp",
+    "assets/human/02_sit/10_act_shy/005_x3.webp",
+    "assets/human/02_sit/10_act_shy/005_x3.webp",
+    "assets/human/02_sit/10_act_shy/005_x3.webp",
+    "assets/human/02_sit/10_act_shy/006_x3.webp",
+    "assets/human/02_sit/10_act_shy/006_x3.webp",
+    "assets/human/02_sit/10_act_shy/006_x3.webp",
+    "assets/human/02_sit/10_act_shy/007_x3.webp",
+    "assets/human/02_sit/10_act_shy/007_x3.webp",
+    "assets/human/02_sit/10_act_shy/007_x3.webp",
+    "assets/human/02_sit/10_act_shy/008_x3.webp",
+    "assets/human/02_sit/10_act_shy/008_x3.webp",
+    "assets/human/02_sit/10_act_shy/008_x3.webp"
+   ]
+  },
+  {
+   "act": "surprised",
+   "frames": [
+    "assets/human/02_sit/11_act_surprised/001_x2.webp",
+    "assets/human/02_sit/11_act_surprised/001_x2.webp",
+    "assets/human/02_sit/11_act_surprised/002_x2.webp",
+    "assets/human/02_sit/11_act_surprised/002_x2.webp",
+    "assets/human/02_sit/11_act_surprised/003_x2.webp",
+    "assets/human/02_sit/11_act_surprised/003_x2.webp",
+    "assets/human/02_sit/11_act_surprised/004_x2.webp",
+    "assets/human/02_sit/11_act_surprised/004_x2.webp",
+    "assets/human/02_sit/11_act_surprised/005_x2.webp",
+    "assets/human/02_sit/11_act_surprised/005_x2.webp",
+    "assets/human/02_sit/11_act_surprised/006_x2.webp",
+    "assets/human/02_sit/11_act_surprised/006_x2.webp",
+    "assets/human/02_sit/11_act_surprised/007_x2.webp",
+    "assets/human/02_sit/11_act_surprised/007_x2.webp",
+    "assets/human/02_sit/11_act_surprised/008_x2.webp",
+    "assets/human/02_sit/11_act_surprised/008_x2.webp"
+   ]
+  },
+  {
+   "act": "sad",
+   "frames": [
+    "assets/human/02_sit/12_act_sad/001_x3.webp",
+    "assets/human/02_sit/12_act_sad/001_x3.webp",
+    "assets/human/02_sit/12_act_sad/001_x3.webp",
+    "assets/human/02_sit/12_act_sad/002_x3.webp",
+    "assets/human/02_sit/12_act_sad/002_x3.webp",
+    "assets/human/02_sit/12_act_sad/002_x3.webp",
+    "assets/human/02_sit/12_act_sad/003_x3.webp",
+    "assets/human/02_sit/12_act_sad/003_x3.webp",
+    "assets/human/02_sit/12_act_sad/003_x3.webp",
+    "assets/human/02_sit/12_act_sad/004_x3.webp",
+    "assets/human/02_sit/12_act_sad/004_x3.webp",
+    "assets/human/02_sit/12_act_sad/004_x3.webp",
+    "assets/human/02_sit/12_act_sad/005_x3.webp",
+    "assets/human/02_sit/12_act_sad/005_x3.webp",
+    "assets/human/02_sit/12_act_sad/005_x3.webp",
+    "assets/human/02_sit/12_act_sad/006_x3.webp",
+    "assets/human/02_sit/12_act_sad/006_x3.webp",
+    "assets/human/02_sit/12_act_sad/006_x3.webp",
+    "assets/human/02_sit/12_act_sad/007_x3.webp",
+    "assets/human/02_sit/12_act_sad/007_x3.webp",
+    "assets/human/02_sit/12_act_sad/007_x3.webp",
+    "assets/human/02_sit/12_act_sad/008_x3.webp",
+    "assets/human/02_sit/12_act_sad/008_x3.webp",
+    "assets/human/02_sit/12_act_sad/008_x3.webp"
+   ]
+  },
+  {
+   "act": null,
+   "frames": [
+    "assets/human/02_sit/99_out/001.webp",
+    "assets/human/02_sit/99_out/002.webp",
+    "assets/human/02_sit/99_out/003.webp",
+    "assets/human/02_sit/99_out/004.webp",
+    "assets/human/02_sit/99_out/005.webp",
+    "assets/human/02_sit/99_out/006.webp",
+    "assets/human/02_sit/99_out/007.webp",
+    "assets/human/02_sit/99_out/008.webp",
+    "assets/human/02_sit/99_out/009.webp",
+    "assets/human/02_sit/99_out/010.webp",
+    "assets/human/02_sit/99_out/011.webp",
+    "assets/human/02_sit/99_out/012.webp",
+    "assets/human/02_sit/99_out/013.webp",
+    "assets/human/02_sit/99_out/014.webp",
+    "assets/human/02_sit/99_out/015.webp"
+   ]
+  }
+ ],
+ "03_happy": [
+  {
+   "act": null,
+   "frames": [
+    "assets/human/03_happy/00_in/001.webp",
+    "assets/human/03_happy/00_in/002.webp"
+   ]
+  },
+  {
+   "act": "hand_on_heart",
+   "frames": [
+    "assets/human/03_happy/01_act_hand_on_heart/001.webp",
+    "assets/human/03_happy/01_act_hand_on_heart/002.webp",
+    "assets/human/03_happy/01_act_hand_on_heart/003.webp",
+    "assets/human/03_happy/01_act_hand_on_heart/004.webp",
+    "assets/human/03_happy/01_act_hand_on_heart/005.webp",
+    "assets/human/03_happy/01_act_hand_on_heart/006.webp"
+   ]
+  },
+  {
+   "act": "laugh",
+   "frames": [
+    "assets/human/03_happy/02_act_laugh/001_x2.webp",
+    "assets/human/03_happy/02_act_laugh/001_x2.webp",
+    "assets/human/03_happy/02_act_laugh/002_x2.webp",
+    "assets/human/03_happy/02_act_laugh/002_x2.webp"
+   ]
+  },
+  {
+   "act": "clap",
+   "frames": [
+    "assets/human/03_happy/03_act_clap/001.webp",
+    "assets/human/03_happy/03_act_clap/002.webp",
+    "assets/human/03_happy/03_act_clap/003.webp",
+    "assets/human/03_happy/03_act_clap/004.webp",
+    "assets/human/03_happy/03_act_clap/005.webp",
+    "assets/human/03_happy/03_act_clap/006.webp"
+   ]
+  },
+  {
+   "act": "cheer",
+   "frames": [
+    "assets/human/03_happy/04_act_cheer/001_x2.webp",
+    "assets/human/03_happy/04_act_cheer/001_x2.webp",
+    "assets/human/03_happy/04_act_cheer/002_x2.webp",
+    "assets/human/03_happy/04_act_cheer/002_x2.webp",
+    "assets/human/03_happy/04_act_cheer/003_x2.webp",
+    "assets/human/03_happy/04_act_cheer/003_x2.webp"
+   ]
+  },
+  {
+   "act": "jump",
+   "frames": [
+    "assets/human/03_happy/05_act_jump/001.webp",
+    "assets/human/03_happy/05_act_jump/002_x2.webp",
+    "assets/human/03_happy/05_act_jump/002_x2.webp",
+    "assets/human/03_happy/05_act_jump/003.webp",
+    "assets/human/03_happy/05_act_jump/004_x2.webp",
+    "assets/human/03_happy/05_act_jump/004_x2.webp"
+   ]
+  },
+  {
+   "act": "thank",
+   "frames": [
+    "assets/human/03_happy/06_act_thank/001_x2.webp",
+    "assets/human/03_happy/06_act_thank/001_x2.webp",
+    "assets/human/03_happy/06_act_thank/002_x2.webp",
+    "assets/human/03_happy/06_act_thank/002_x2.webp",
+    "assets/human/03_happy/06_act_thank/003_x2.webp",
+    "assets/human/03_happy/06_act_thank/003_x2.webp",
+    "assets/human/03_happy/06_act_thank/004_x2.webp",
+    "assets/human/03_happy/06_act_thank/004_x2.webp",
+    "assets/human/03_happy/06_act_thank/005_x2.webp",
+    "assets/human/03_happy/06_act_thank/005_x2.webp",
+    "assets/human/03_happy/06_act_thank/006_x2.webp",
+    "assets/human/03_happy/06_act_thank/006_x2.webp"
+   ]
+  },
+  {
+   "act": "open_arms",
+   "frames": [
+    "assets/human/03_happy/07_act_open_arms/001.webp",
+    "assets/human/03_happy/07_act_open_arms/002.webp",
+    "assets/human/03_happy/07_act_open_arms/003.webp",
+    "assets/human/03_happy/07_act_open_arms/004.webp",
+    "assets/human/03_happy/07_act_open_arms/005.webp",
+    "assets/human/03_happy/07_act_open_arms/006.webp",
+    "assets/human/03_happy/07_act_open_arms/007.webp",
+    "assets/human/03_happy/07_act_open_arms/008.webp"
+   ]
+  },
+  {
+   "act": "wave",
+   "frames": [
+    "assets/human/03_happy/08_act_wave/001.webp",
+    "assets/human/03_happy/08_act_wave/002.webp",
+    "assets/human/03_happy/08_act_wave/003.webp",
+    "assets/human/03_happy/08_act_wave/004.webp"
+   ]
+  },
+  {
+   "act": null,
+   "frames": [
+    "assets/human/03_happy/99_out/001.webp",
+    "assets/human/03_happy/99_out/002.webp",
+    "assets/human/03_happy/99_out/003.webp",
+    "assets/human/03_happy/99_out/004.webp",
+    "assets/human/03_happy/99_out/005.webp",
+    "assets/human/03_happy/99_out/006.webp"
+   ]
+  }
+ ],
+ "04_sad": [
+  {
+   "act": null,
+   "frames": [
+    "assets/human/04_sad/00_in/001.webp",
+    "assets/human/04_sad/00_in/002.webp",
+    "assets/human/04_sad/00_in/003.webp",
+    "assets/human/04_sad/00_in/004.webp",
+    "assets/human/04_sad/00_in/005.webp"
+   ]
+  },
+  {
+   "act": "downcast",
+   "frames": [
+    "assets/human/04_sad/01_act_downcast/001_x2.webp",
+    "assets/human/04_sad/01_act_downcast/001_x2.webp",
+    "assets/human/04_sad/01_act_downcast/002_x2.webp",
+    "assets/human/04_sad/01_act_downcast/002_x2.webp",
+    "assets/human/04_sad/01_act_downcast/003_x2.webp",
+    "assets/human/04_sad/01_act_downcast/003_x2.webp",
+    "assets/human/04_sad/01_act_downcast/004_x2.webp",
+    "assets/human/04_sad/01_act_downcast/004_x2.webp"
+   ]
+  },
+  {
+   "act": "heartache",
+   "frames": [
+    "assets/human/04_sad/02_act_heartache/001_x2.webp",
+    "assets/human/04_sad/02_act_heartache/001_x2.webp",
+    "assets/human/04_sad/02_act_heartache/002_x2.webp",
+    "assets/human/04_sad/02_act_heartache/002_x2.webp",
+    "assets/human/04_sad/02_act_heartache/003_x2.webp",
+    "assets/human/04_sad/02_act_heartache/003_x2.webp",
+    "assets/human/04_sad/02_act_heartache/004_x2.webp",
+    "assets/human/04_sad/02_act_heartache/004_x2.webp",
+    "assets/human/04_sad/02_act_heartache/005_x2.webp",
+    "assets/human/04_sad/02_act_heartache/005_x2.webp",
+    "assets/human/04_sad/02_act_heartache/006_x2.webp",
+    "assets/human/04_sad/02_act_heartache/006_x2.webp",
+    "assets/human/04_sad/02_act_heartache/007_x2.webp",
+    "assets/human/04_sad/02_act_heartache/007_x2.webp"
+   ]
+  },
+  {
+   "act": "restless",
+   "frames": [
+    "assets/human/04_sad/03_act_restless/001_x2.webp",
+    "assets/human/04_sad/03_act_restless/001_x2.webp",
+    "assets/human/04_sad/03_act_restless/002_x2.webp",
+    "assets/human/04_sad/03_act_restless/002_x2.webp",
+    "assets/human/04_sad/03_act_restless/003_x2.webp",
+    "assets/human/04_sad/03_act_restless/003_x2.webp",
+    "assets/human/04_sad/03_act_restless/004_x2.webp",
+    "assets/human/04_sad/03_act_restless/004_x2.webp"
+   ]
+  },
+  {
+   "act": "withdrawn",
+   "frames": [
+    "assets/human/04_sad/04_act_withdrawn/001_x3.webp",
+    "assets/human/04_sad/04_act_withdrawn/001_x3.webp",
+    "assets/human/04_sad/04_act_withdrawn/001_x3.webp",
+    "assets/human/04_sad/04_act_withdrawn/002_x3.webp",
+    "assets/human/04_sad/04_act_withdrawn/002_x3.webp",
+    "assets/human/04_sad/04_act_withdrawn/002_x3.webp",
+    "assets/human/04_sad/04_act_withdrawn/003_x3.webp",
+    "assets/human/04_sad/04_act_withdrawn/003_x3.webp",
+    "assets/human/04_sad/04_act_withdrawn/003_x3.webp",
+    "assets/human/04_sad/04_act_withdrawn/004_x3.webp",
+    "assets/human/04_sad/04_act_withdrawn/004_x3.webp",
+    "assets/human/04_sad/04_act_withdrawn/004_x3.webp"
+   ]
+  },
+  {
+   "act": "crushed",
+   "frames": [
+    "assets/human/04_sad/05_act_crushed/001_x4.webp",
+    "assets/human/04_sad/05_act_crushed/001_x4.webp",
+    "assets/human/04_sad/05_act_crushed/001_x4.webp",
+    "assets/human/04_sad/05_act_crushed/001_x4.webp",
+    "assets/human/04_sad/05_act_crushed/002_x4.webp",
+    "assets/human/04_sad/05_act_crushed/002_x4.webp",
+    "assets/human/04_sad/05_act_crushed/002_x4.webp",
+    "assets/human/04_sad/05_act_crushed/002_x4.webp",
+    "assets/human/04_sad/05_act_crushed/003_x4.webp",
+    "assets/human/04_sad/05_act_crushed/003_x4.webp",
+    "assets/human/04_sad/05_act_crushed/003_x4.webp",
+    "assets/human/04_sad/05_act_crushed/003_x4.webp"
+   ]
+  },
+  {
+   "act": null,
+   "frames": [
+    "assets/human/04_sad/99_out/001.webp",
+    "assets/human/04_sad/99_out/002.webp",
+    "assets/human/04_sad/99_out/003.webp",
+    "assets/human/04_sad/99_out/004.webp",
+    "assets/human/04_sad/99_out/005.webp",
+    "assets/human/04_sad/99_out/006.webp",
+    "assets/human/04_sad/99_out/007.webp",
+    "assets/human/04_sad/99_out/008.webp",
+    "assets/human/04_sad/99_out/009.webp",
+    "assets/human/04_sad/99_out/010.webp",
+    "assets/human/04_sad/99_out/011.webp",
+    "assets/human/04_sad/99_out/012.webp"
+   ]
+  }
+ ],
+ "05_angry": [
+  {
+   "act": null,
+   "frames": [
+    "assets/human/05_angry/00_in/001.webp",
+    "assets/human/05_angry/00_in/002.webp",
+    "assets/human/05_angry/00_in/003.webp"
+   ]
+  },
+  {
+   "act": "cross_arms",
+   "frames": [
+    "assets/human/05_angry/01_act_cross_arms/001_x2.webp",
+    "assets/human/05_angry/01_act_cross_arms/001_x2.webp",
+    "assets/human/05_angry/01_act_cross_arms/002_x2.webp",
+    "assets/human/05_angry/01_act_cross_arms/002_x2.webp",
+    "assets/human/05_angry/01_act_cross_arms/003_x2.webp",
+    "assets/human/05_angry/01_act_cross_arms/003_x2.webp"
+   ]
+  },
+  {
+   "act": "shout",
+   "frames": [
+    "assets/human/05_angry/02_act_shout/001_x3.webp",
+    "assets/human/05_angry/02_act_shout/001_x3.webp",
+    "assets/human/05_angry/02_act_shout/001_x3.webp",
+    "assets/human/05_angry/02_act_shout/002_x3.webp",
+    "assets/human/05_angry/02_act_shout/002_x3.webp",
+    "assets/human/05_angry/02_act_shout/002_x3.webp"
+   ]
+  },
+  {
+   "act": "point",
+   "frames": [
+    "assets/human/05_angry/03_act_point/001_x2.webp",
+    "assets/human/05_angry/03_act_point/001_x2.webp",
+    "assets/human/05_angry/03_act_point/002_x2.webp",
+    "assets/human/05_angry/03_act_point/002_x2.webp",
+    "assets/human/05_angry/03_act_point/003_x2.webp",
+    "assets/human/05_angry/03_act_point/003_x2.webp",
+    "assets/human/05_angry/03_act_point/004_x2.webp",
+    "assets/human/05_angry/03_act_point/004_x2.webp"
+   ]
+  },
+  {
+   "act": "shake_fist",
+   "frames": [
+    "assets/human/05_angry/04_act_shake_fist/001_x2.webp",
+    "assets/human/05_angry/04_act_shake_fist/001_x2.webp",
+    "assets/human/05_angry/04_act_shake_fist/002_x2.webp",
+    "assets/human/05_angry/04_act_shake_fist/002_x2.webp",
+    "assets/human/05_angry/04_act_shake_fist/003_x2.webp",
+    "assets/human/05_angry/04_act_shake_fist/003_x2.webp"
+   ]
+  },
+  {
+   "act": "despair",
+   "frames": [
+    "assets/human/05_angry/05_act_despair/001_x2.webp",
+    "assets/human/05_angry/05_act_despair/001_x2.webp",
+    "assets/human/05_angry/05_act_despair/002_x2.webp",
+    "assets/human/05_angry/05_act_despair/002_x2.webp",
+    "assets/human/05_angry/05_act_despair/003_x2.webp",
+    "assets/human/05_angry/05_act_despair/003_x2.webp",
+    "assets/human/05_angry/05_act_despair/004_x2.webp",
+    "assets/human/05_angry/05_act_despair/004_x2.webp"
+   ]
+  },
+  {
+   "act": "rage",
+   "frames": [
+    "assets/human/05_angry/06_act_rage/001_x2.webp",
+    "assets/human/05_angry/06_act_rage/001_x2.webp",
+    "assets/human/05_angry/06_act_rage/002_x2.webp",
+    "assets/human/05_angry/06_act_rage/002_x2.webp",
+    "assets/human/05_angry/06_act_rage/003_x2.webp",
+    "assets/human/05_angry/06_act_rage/003_x2.webp"
+   ]
+  },
+  {
+   "act": "fight",
+   "frames": [
+    "assets/human/05_angry/07_act_fight/001_x2.webp",
+    "assets/human/05_angry/07_act_fight/001_x2.webp",
+    "assets/human/05_angry/07_act_fight/002_x2.webp",
+    "assets/human/05_angry/07_act_fight/002_x2.webp",
+    "assets/human/05_angry/07_act_fight/003_x2.webp",
+    "assets/human/05_angry/07_act_fight/003_x2.webp"
+   ]
+  },
+  {
+   "act": "kick",
+   "frames": [
+    "assets/human/05_angry/08_act_kick/001.webp",
+    "assets/human/05_angry/08_act_kick/002.webp",
+    "assets/human/05_angry/08_act_kick/003.webp",
+    "assets/human/05_angry/08_act_kick/004.webp",
+    "assets/human/05_angry/08_act_kick/005.webp",
+    "assets/human/05_angry/08_act_kick/006.webp"
+   ]
+  },
+  {
+   "act": "stomp",
+   "frames": [
+    "assets/human/05_angry/09_act_stomp/001_x2.webp",
+    "assets/human/05_angry/09_act_stomp/001_x2.webp",
+    "assets/human/05_angry/09_act_stomp/002_x2.webp",
+    "assets/human/05_angry/09_act_stomp/002_x2.webp",
+    "assets/human/05_angry/09_act_stomp/003_x2.webp",
+    "assets/human/05_angry/09_act_stomp/003_x2.webp"
+   ]
+  },
+  {
+   "act": "glare",
+   "frames": [
+    "assets/human/05_angry/10_act_glare/001_x3.webp",
+    "assets/human/05_angry/10_act_glare/001_x3.webp",
+    "assets/human/05_angry/10_act_glare/001_x3.webp",
+    "assets/human/05_angry/10_act_glare/002_x3.webp",
+    "assets/human/05_angry/10_act_glare/002_x3.webp",
+    "assets/human/05_angry/10_act_glare/002_x3.webp",
+    "assets/human/05_angry/10_act_glare/003_x3.webp",
+    "assets/human/05_angry/10_act_glare/003_x3.webp",
+    "assets/human/05_angry/10_act_glare/003_x3.webp",
+    "assets/human/05_angry/10_act_glare/004_x3.webp",
+    "assets/human/05_angry/10_act_glare/004_x3.webp",
+    "assets/human/05_angry/10_act_glare/004_x3.webp",
+    "assets/human/05_angry/10_act_glare/005_x3.webp",
+    "assets/human/05_angry/10_act_glare/005_x3.webp",
+    "assets/human/05_angry/10_act_glare/005_x3.webp"
+   ]
+  },
+  {
+   "act": null,
+   "frames": [
+    "assets/human/05_angry/99_out/001.webp",
+    "assets/human/05_angry/99_out/002.webp",
+    "assets/human/05_angry/99_out/003.webp",
+    "assets/human/05_angry/99_out/004.webp",
+    "assets/human/05_angry/99_out/005.webp",
+    "assets/human/05_angry/99_out/006.webp",
+    "assets/human/05_angry/99_out/007.webp",
+    "assets/human/05_angry/99_out/008.webp",
+    "assets/human/05_angry/99_out/009.webp"
+   ]
+  }
+ ],
+ "06_afraid": [
+  {
+   "act": null,
+   "frames": [
+    "assets/human/06_afraid/00_in/001.webp",
+    "assets/human/06_afraid/00_in/002.webp",
+    "assets/human/06_afraid/00_in/003.webp",
+    "assets/human/06_afraid/00_in/004.webp",
+    "assets/human/06_afraid/00_in/005.webp",
+    "assets/human/06_afraid/00_in/006.webp"
+   ]
+  },
+  {
+   "act": "tremble",
+   "frames": [
+    "assets/human/06_afraid/01_act_tremble/001.webp",
+    "assets/human/06_afraid/01_act_tremble/002.webp",
+    "assets/human/06_afraid/01_act_tremble/003.webp",
+    "assets/human/06_afraid/01_act_tremble/004.webp",
+    "assets/human/06_afraid/01_act_tremble/005.webp",
+    "assets/human/06_afraid/01_act_tremble/006.webp",
+    "assets/human/06_afraid/01_act_tremble/007.webp"
+   ]
+  },
+  {
+   "act": null,
+   "frames": [
+    "assets/human/06_afraid/99_out/001.webp",
+    "assets/human/06_afraid/99_out/002.webp",
+    "assets/human/06_afraid/99_out/003.webp",
+    "assets/human/06_afraid/99_out/004.webp",
+    "assets/human/06_afraid/99_out/005.webp",
+    "assets/human/06_afraid/99_out/006.webp",
+    "assets/human/06_afraid/99_out/007.webp"
+   ]
+  }
+ ],
+ "07_hide": [
+  {
+   "act": null,
+   "frames": [
+    "assets/human/07_hide/00_in/001.webp",
+    "assets/human/07_hide/00_in/002.webp",
+    "assets/human/07_hide/00_in/003.webp",
+    "assets/human/07_hide/00_in/004.webp",
+    "assets/human/07_hide/00_in/005.webp",
+    "assets/human/07_hide/00_in/006.webp",
+    "assets/human/07_hide/00_in/007.webp",
+    "assets/human/07_hide/00_in/008.webp",
+    "assets/human/07_hide/00_in/009.webp",
+    "assets/human/07_hide/00_in/010.webp",
+    "assets/human/07_hide/00_in/011.webp",
+    "assets/human/07_hide/00_in/012.webp",
+    "assets/human/07_hide/00_in/013.webp",
+    "assets/human/07_hide/00_in/014.webp",
+    "assets/human/07_hide/00_in/015.webp",
+    "assets/human/07_hide/00_in/016.webp",
+    "assets/human/07_hide/00_in/017.webp",
+    "assets/human/07_hide/00_in/018.webp",
+    "assets/human/07_hide/00_in/019.webp",
+    "assets/human/07_hide/00_in/020.webp",
+    "assets/human/07_hide/00_in/021.webp",
+    "assets/human/07_hide/00_in/022.webp",
+    "assets/human/07_hide/00_in/023.webp"
+   ]
+  },
+  {
+   "act": "cower",
+   "frames": [
+    "assets/human/07_hide/01_act_cower/001.webp",
+    "assets/human/07_hide/01_act_cower/002.webp",
+    "assets/human/07_hide/01_act_cower/003.webp",
+    "assets/human/07_hide/01_act_cower/004.webp",
+    "assets/human/07_hide/01_act_cower/005.webp",
+    "assets/human/07_hide/01_act_cower/006.webp",
+    "assets/human/07_hide/01_act_cower/007.webp",
+    "assets/human/07_hide/01_act_cower/008.webp",
+    "assets/human/07_hide/01_act_cower/009.webp"
+   ]
+  },
+  {
+   "act": null,
+   "frames": [
+    "assets/human/07_hide/99_out/001.webp",
+    "assets/human/07_hide/99_out/002.webp",
+    "assets/human/07_hide/99_out/003.webp",
+    "assets/human/07_hide/99_out/004.webp",
+    "assets/human/07_hide/99_out/005.webp",
+    "assets/human/07_hide/99_out/006.webp",
+    "assets/human/07_hide/99_out/007.webp",
+    "assets/human/07_hide/99_out/008.webp",
+    "assets/human/07_hide/99_out/009.webp",
+    "assets/human/07_hide/99_out/010.webp",
+    "assets/human/07_hide/99_out/011.webp",
+    "assets/human/07_hide/99_out/012.webp",
+    "assets/human/07_hide/99_out/013.webp",
+    "assets/human/07_hide/99_out/014.webp",
+    "assets/human/07_hide/99_out/015.webp"
+   ]
+  }
+ ],
+ "08_wondering": [
+  {
+   "act": null,
+   "frames": [
+    "assets/human/08_wondering/00_in/001.webp",
+    "assets/human/08_wondering/00_in/002.webp",
+    "assets/human/08_wondering/00_in/003.webp",
+    "assets/human/08_wondering/00_in/004.webp"
+   ]
+  },
+  {
+   "act": "think",
+   "frames": [
+    "assets/human/08_wondering/01_act_think/001_x2.webp",
+    "assets/human/08_wondering/01_act_think/001_x2.webp",
+    "assets/human/08_wondering/01_act_think/002_x2.webp",
+    "assets/human/08_wondering/01_act_think/002_x2.webp",
+    "assets/human/08_wondering/01_act_think/003_x2.webp",
+    "assets/human/08_wondering/01_act_think/003_x2.webp",
+    "assets/human/08_wondering/01_act_think/004_x2.webp",
+    "assets/human/08_wondering/01_act_think/004_x2.webp",
+    "assets/human/08_wondering/01_act_think/005_x2.webp",
+    "assets/human/08_wondering/01_act_think/005_x2.webp",
+    "assets/human/08_wondering/01_act_think/006_x2.webp",
+    "assets/human/08_wondering/01_act_think/006_x2.webp",
+    "assets/human/08_wondering/01_act_think/007_x2.webp",
+    "assets/human/08_wondering/01_act_think/007_x2.webp",
+    "assets/human/08_wondering/01_act_think/008_x2.webp",
+    "assets/human/08_wondering/01_act_think/008_x2.webp",
+    "assets/human/08_wondering/01_act_think/009_x2.webp",
+    "assets/human/08_wondering/01_act_think/009_x2.webp"
+   ]
+  },
+  {
+   "act": "scratch_head",
+   "frames": [
+    "assets/human/08_wondering/02_act_scratch_head/001.webp",
+    "assets/human/08_wondering/02_act_scratch_head/002.webp",
+    "assets/human/08_wondering/02_act_scratch_head/003.webp",
+    "assets/human/08_wondering/02_act_scratch_head/004.webp",
+    "assets/human/08_wondering/02_act_scratch_head/005.webp"
+   ]
+  },
+  {
+   "act": "puzzled",
+   "frames": [
+    "assets/human/08_wondering/03_act_puzzled/001_x3.webp",
+    "assets/human/08_wondering/03_act_puzzled/001_x3.webp",
+    "assets/human/08_wondering/03_act_puzzled/001_x3.webp",
+    "assets/human/08_wondering/03_act_puzzled/002_x3.webp",
+    "assets/human/08_wondering/03_act_puzzled/002_x3.webp",
+    "assets/human/08_wondering/03_act_puzzled/002_x3.webp",
+    "assets/human/08_wondering/03_act_puzzled/003_x3.webp",
+    "assets/human/08_wondering/03_act_puzzled/003_x3.webp",
+    "assets/human/08_wondering/03_act_puzzled/003_x3.webp"
+   ]
+  },
+  {
+   "act": "shrug",
+   "frames": [
+    "assets/human/08_wondering/04_act_shrug/001_x2.webp",
+    "assets/human/08_wondering/04_act_shrug/001_x2.webp",
+    "assets/human/08_wondering/04_act_shrug/002_x2.webp",
+    "assets/human/08_wondering/04_act_shrug/002_x2.webp",
+    "assets/human/08_wondering/04_act_shrug/003_x2.webp",
+    "assets/human/08_wondering/04_act_shrug/003_x2.webp",
+    "assets/human/08_wondering/04_act_shrug/004_x2.webp",
+    "assets/human/08_wondering/04_act_shrug/004_x2.webp",
+    "assets/human/08_wondering/04_act_shrug/005_x2.webp",
+    "assets/human/08_wondering/04_act_shrug/005_x2.webp",
+    "assets/human/08_wondering/04_act_shrug/006_x2.webp",
+    "assets/human/08_wondering/04_act_shrug/006_x2.webp",
+    "assets/human/08_wondering/04_act_shrug/007_x2.webp",
+    "assets/human/08_wondering/04_act_shrug/007_x2.webp",
+    "assets/human/08_wondering/04_act_shrug/008_x2.webp",
+    "assets/human/08_wondering/04_act_shrug/008_x2.webp"
+   ]
+  },
+  {
+   "act": "doubt",
+   "frames": [
+    "assets/human/08_wondering/05_act_doubt/001_x3.webp",
+    "assets/human/08_wondering/05_act_doubt/001_x3.webp",
+    "assets/human/08_wondering/05_act_doubt/001_x3.webp",
+    "assets/human/08_wondering/05_act_doubt/002_x3.webp",
+    "assets/human/08_wondering/05_act_doubt/002_x3.webp",
+    "assets/human/08_wondering/05_act_doubt/002_x3.webp",
+    "assets/human/08_wondering/05_act_doubt/003_x3.webp",
+    "assets/human/08_wondering/05_act_doubt/003_x3.webp",
+    "assets/human/08_wondering/05_act_doubt/003_x3.webp",
+    "assets/human/08_wondering/05_act_doubt/004_x3.webp",
+    "assets/human/08_wondering/05_act_doubt/004_x3.webp",
+    "assets/human/08_wondering/05_act_doubt/004_x3.webp",
+    "assets/human/08_wondering/05_act_doubt/005_x3.webp",
+    "assets/human/08_wondering/05_act_doubt/005_x3.webp",
+    "assets/human/08_wondering/05_act_doubt/005_x3.webp"
+   ]
+  },
+  {
+   "act": null,
+   "frames": [
+    "assets/human/08_wondering/99_out/001.webp",
+    "assets/human/08_wondering/99_out/002.webp",
+    "assets/human/08_wondering/99_out/003.webp",
+    "assets/human/08_wondering/99_out/004.webp",
+    "assets/human/08_wondering/99_out/005.webp",
+    "assets/human/08_wondering/99_out/006.webp",
+    "assets/human/08_wondering/99_out/007.webp",
+    "assets/human/08_wondering/99_out/008.webp",
+    "assets/human/08_wondering/99_out/009.webp",
+    "assets/human/08_wondering/99_out/010.webp"
+   ]
+  }
+ ],
+ "09_arguing": [
+  {
+   "act": null,
+   "frames": [
+    "assets/human/09_arguing/00_in/001.webp",
+    "assets/human/09_arguing/00_in/002.webp",
+    "assets/human/09_arguing/00_in/003.webp"
+   ]
+  },
+  {
+   "act": "accuse",
+   "frames": [
+    "assets/human/09_arguing/01_act_accuse/001_x2.webp",
+    "assets/human/09_arguing/01_act_accuse/001_x2.webp",
+    "assets/human/09_arguing/01_act_accuse/002_x2.webp",
+    "assets/human/09_arguing/01_act_accuse/002_x2.webp",
+    "assets/human/09_arguing/01_act_accuse/003_x2.webp",
+    "assets/human/09_arguing/01_act_accuse/003_x2.webp",
+    "assets/human/09_arguing/01_act_accuse/004_x2.webp",
+    "assets/human/09_arguing/01_act_accuse/004_x2.webp"
+   ]
+  },
+  {
+   "act": "explain",
+   "frames": [
+    "assets/human/09_arguing/02_act_explain/001_x2.webp",
+    "assets/human/09_arguing/02_act_explain/001_x2.webp",
+    "assets/human/09_arguing/02_act_explain/002_x2.webp",
+    "assets/human/09_arguing/02_act_explain/002_x2.webp",
+    "assets/human/09_arguing/02_act_explain/003_x2.webp",
+    "assets/human/09_arguing/02_act_explain/003_x2.webp",
+    "assets/human/09_arguing/02_act_explain/004_x2.webp",
+    "assets/human/09_arguing/02_act_explain/004_x2.webp",
+    "assets/human/09_arguing/02_act_explain/005_x2.webp",
+    "assets/human/09_arguing/02_act_explain/005_x2.webp",
+    "assets/human/09_arguing/02_act_explain/006_x2.webp",
+    "assets/human/09_arguing/02_act_explain/006_x2.webp",
+    "assets/human/09_arguing/02_act_explain/007_x2.webp",
+    "assets/human/09_arguing/02_act_explain/007_x2.webp",
+    "assets/human/09_arguing/02_act_explain/008_x2.webp",
+    "assets/human/09_arguing/02_act_explain/008_x2.webp"
+   ]
+  },
+  {
+   "act": "plead",
+   "frames": [
+    "assets/human/09_arguing/03_act_plead/001_x4.webp",
+    "assets/human/09_arguing/03_act_plead/001_x4.webp",
+    "assets/human/09_arguing/03_act_plead/001_x4.webp",
+    "assets/human/09_arguing/03_act_plead/001_x4.webp",
+    "assets/human/09_arguing/03_act_plead/002_x4.webp",
+    "assets/human/09_arguing/03_act_plead/002_x4.webp",
+    "assets/human/09_arguing/03_act_plead/002_x4.webp",
+    "assets/human/09_arguing/03_act_plead/002_x4.webp"
+   ]
+  },
+  {
+   "act": "outburst",
+   "frames": [
+    "assets/human/09_arguing/04_act_outburst/001_x3.webp",
+    "assets/human/09_arguing/04_act_outburst/001_x3.webp",
+    "assets/human/09_arguing/04_act_outburst/001_x3.webp",
+    "assets/human/09_arguing/04_act_outburst/002_x3.webp",
+    "assets/human/09_arguing/04_act_outburst/002_x3.webp",
+    "assets/human/09_arguing/04_act_outburst/002_x3.webp"
+   ]
+  },
+  {
+   "act": "refuse",
+   "frames": [
+    "assets/human/09_arguing/05_act_refuse/001_x2.webp",
+    "assets/human/09_arguing/05_act_refuse/001_x2.webp",
+    "assets/human/09_arguing/05_act_refuse/002_x2.webp",
+    "assets/human/09_arguing/05_act_refuse/002_x2.webp",
+    "assets/human/09_arguing/05_act_refuse/003_x2.webp",
+    "assets/human/09_arguing/05_act_refuse/003_x2.webp",
+    "assets/human/09_arguing/05_act_refuse/004_x2.webp",
+    "assets/human/09_arguing/05_act_refuse/004_x2.webp"
+   ]
+  },
+  {
+   "act": "despair",
+   "frames": [
+    "assets/human/09_arguing/06_act_despair/001_x4.webp",
+    "assets/human/09_arguing/06_act_despair/001_x4.webp",
+    "assets/human/09_arguing/06_act_despair/001_x4.webp",
+    "assets/human/09_arguing/06_act_despair/001_x4.webp",
+    "assets/human/09_arguing/06_act_despair/002_x4.webp",
+    "assets/human/09_arguing/06_act_despair/002_x4.webp",
+    "assets/human/09_arguing/06_act_despair/002_x4.webp",
+    "assets/human/09_arguing/06_act_despair/002_x4.webp"
+   ]
+  },
+  {
+   "act": "dismiss",
+   "frames": [
+    "assets/human/09_arguing/07_act_dismiss/001_x2.webp",
+    "assets/human/09_arguing/07_act_dismiss/001_x2.webp",
+    "assets/human/09_arguing/07_act_dismiss/002_x2.webp",
+    "assets/human/09_arguing/07_act_dismiss/002_x2.webp",
+    "assets/human/09_arguing/07_act_dismiss/003_x2.webp",
+    "assets/human/09_arguing/07_act_dismiss/003_x2.webp",
+    "assets/human/09_arguing/07_act_dismiss/004_x2.webp",
+    "assets/human/09_arguing/07_act_dismiss/004_x2.webp"
+   ]
+  },
+  {
+   "act": "shrug",
+   "frames": [
+    "assets/human/09_arguing/08_act_shrug/001_x3.webp",
+    "assets/human/09_arguing/08_act_shrug/001_x3.webp",
+    "assets/human/09_arguing/08_act_shrug/001_x3.webp",
+    "assets/human/09_arguing/08_act_shrug/002_x3.webp",
+    "assets/human/09_arguing/08_act_shrug/002_x3.webp",
+    "assets/human/09_arguing/08_act_shrug/002_x3.webp",
+    "assets/human/09_arguing/08_act_shrug/003_x3.webp",
+    "assets/human/09_arguing/08_act_shrug/003_x3.webp",
+    "assets/human/09_arguing/08_act_shrug/003_x3.webp"
+   ]
+  },
+  {
+   "act": "defiant",
+   "frames": [
+    "assets/human/09_arguing/09_act_defiant/001_x4.webp",
+    "assets/human/09_arguing/09_act_defiant/001_x4.webp",
+    "assets/human/09_arguing/09_act_defiant/001_x4.webp",
+    "assets/human/09_arguing/09_act_defiant/001_x4.webp",
+    "assets/human/09_arguing/09_act_defiant/002_x4.webp",
+    "assets/human/09_arguing/09_act_defiant/002_x4.webp",
+    "assets/human/09_arguing/09_act_defiant/002_x4.webp",
+    "assets/human/09_arguing/09_act_defiant/002_x4.webp",
+    "assets/human/09_arguing/09_act_defiant/003_x4.webp",
+    "assets/human/09_arguing/09_act_defiant/003_x4.webp",
+    "assets/human/09_arguing/09_act_defiant/003_x4.webp",
+    "assets/human/09_arguing/09_act_defiant/003_x4.webp"
+   ]
+  },
+  {
+   "act": null,
+   "frames": [
+    "assets/human/09_arguing/99_out/001.webp",
+    "assets/human/09_arguing/99_out/002.webp",
+    "assets/human/09_arguing/99_out/003.webp",
+    "assets/human/09_arguing/99_out/004.webp",
+    "assets/human/09_arguing/99_out/005.webp",
+    "assets/human/09_arguing/99_out/006.webp",
+    "assets/human/09_arguing/99_out/007.webp"
+   ]
+  }
+ ],
+ "10_protest": [
+  {
+   "act": null,
+   "frames": [
+    "assets/human/10_protest/00_in/001.webp"
+   ]
+  },
+  {
+   "act": "cross_arms",
+   "frames": [
+    "assets/human/10_protest/01_act_cross_arms/001_x4.webp",
+    "assets/human/10_protest/01_act_cross_arms/001_x4.webp",
+    "assets/human/10_protest/01_act_cross_arms/001_x4.webp",
+    "assets/human/10_protest/01_act_cross_arms/001_x4.webp",
+    "assets/human/10_protest/01_act_cross_arms/002_x4.webp",
+    "assets/human/10_protest/01_act_cross_arms/002_x4.webp",
+    "assets/human/10_protest/01_act_cross_arms/002_x4.webp",
+    "assets/human/10_protest/01_act_cross_arms/002_x4.webp",
+    "assets/human/10_protest/01_act_cross_arms/003_x4.webp",
+    "assets/human/10_protest/01_act_cross_arms/003_x4.webp",
+    "assets/human/10_protest/01_act_cross_arms/003_x4.webp",
+    "assets/human/10_protest/01_act_cross_arms/003_x4.webp"
+   ]
+  },
+  {
+   "act": "argue",
+   "frames": [
+    "assets/human/10_protest/02_act_argue/001_x2.webp",
+    "assets/human/10_protest/02_act_argue/001_x2.webp",
+    "assets/human/10_protest/02_act_argue/002_x2.webp",
+    "assets/human/10_protest/02_act_argue/002_x2.webp",
+    "assets/human/10_protest/02_act_argue/003_x2.webp",
+    "assets/human/10_protest/02_act_argue/003_x2.webp",
+    "assets/human/10_protest/02_act_argue/004_x2.webp",
+    "assets/human/10_protest/02_act_argue/004_x2.webp"
+   ]
+  },
+  {
+   "act": "despair",
+   "frames": [
+    "assets/human/10_protest/03_act_despair/001_x4.webp",
+    "assets/human/10_protest/03_act_despair/001_x4.webp",
+    "assets/human/10_protest/03_act_despair/001_x4.webp",
+    "assets/human/10_protest/03_act_despair/001_x4.webp",
+    "assets/human/10_protest/03_act_despair/002_x4.webp",
+    "assets/human/10_protest/03_act_despair/002_x4.webp",
+    "assets/human/10_protest/03_act_despair/002_x4.webp",
+    "assets/human/10_protest/03_act_despair/002_x4.webp"
+   ]
+  },
+  {
+   "act": "kick",
+   "frames": [
+    "assets/human/10_protest/04_act_kick/001.webp",
+    "assets/human/10_protest/04_act_kick/002.webp",
+    "assets/human/10_protest/04_act_kick/003.webp",
+    "assets/human/10_protest/04_act_kick/004.webp"
+   ]
+  },
+  {
+   "act": "stomp",
+   "frames": [
+    "assets/human/10_protest/05_act_stomp/001_x2.webp",
+    "assets/human/10_protest/05_act_stomp/001_x2.webp",
+    "assets/human/10_protest/05_act_stomp/002_x2.webp",
+    "assets/human/10_protest/05_act_stomp/002_x2.webp"
+   ]
+  },
+  {
+   "act": "hands_on_hips",
+   "frames": [
+    "assets/human/10_protest/06_act_hands_on_hips/001_x3.webp",
+    "assets/human/10_protest/06_act_hands_on_hips/001_x3.webp",
+    "assets/human/10_protest/06_act_hands_on_hips/001_x3.webp",
+    "assets/human/10_protest/06_act_hands_on_hips/002_x3.webp",
+    "assets/human/10_protest/06_act_hands_on_hips/002_x3.webp",
+    "assets/human/10_protest/06_act_hands_on_hips/002_x3.webp",
+    "assets/human/10_protest/06_act_hands_on_hips/003_x3.webp",
+    "assets/human/10_protest/06_act_hands_on_hips/003_x3.webp",
+    "assets/human/10_protest/06_act_hands_on_hips/003_x3.webp"
+   ]
+  },
+  {
+   "act": null,
+   "frames": [
+    "assets/human/10_protest/99_out/001.webp",
+    "assets/human/10_protest/99_out/002.webp",
+    "assets/human/10_protest/99_out/003.webp",
+    "assets/human/10_protest/99_out/004.webp",
+    "assets/human/10_protest/99_out/005.webp"
+   ]
+  }
+ ],
+ "11_sulk": [
+  {
+   "act": null,
+   "frames": [
+    "assets/human/11_sulk/00_in/001.webp",
+    "assets/human/11_sulk/00_in/002.webp",
+    "assets/human/11_sulk/00_in/003.webp",
+    "assets/human/11_sulk/00_in/004.webp",
+    "assets/human/11_sulk/00_in/005.webp",
+    "assets/human/11_sulk/00_in/006.webp",
+    "assets/human/11_sulk/00_in/007.webp",
+    "assets/human/11_sulk/00_in/008.webp",
+    "assets/human/11_sulk/00_in/009.webp",
+    "assets/human/11_sulk/00_in/010.webp",
+    "assets/human/11_sulk/00_in/011.webp"
+   ]
+  },
+  {
+   "act": "sulk",
+   "frames": [
+    "assets/human/11_sulk/01_act_sulk/001_x12.webp",
+    "assets/human/11_sulk/01_act_sulk/001_x12.webp",
+    "assets/human/11_sulk/01_act_sulk/001_x12.webp",
+    "assets/human/11_sulk/01_act_sulk/001_x12.webp",
+    "assets/human/11_sulk/01_act_sulk/001_x12.webp",
+    "assets/human/11_sulk/01_act_sulk/001_x12.webp",
+    "assets/human/11_sulk/01_act_sulk/001_x12.webp",
+    "assets/human/11_sulk/01_act_sulk/001_x12.webp",
+    "assets/human/11_sulk/01_act_sulk/001_x12.webp",
+    "assets/human/11_sulk/01_act_sulk/001_x12.webp",
+    "assets/human/11_sulk/01_act_sulk/001_x12.webp",
+    "assets/human/11_sulk/01_act_sulk/001_x12.webp",
+    "assets/human/11_sulk/01_act_sulk/002_x12.webp",
+    "assets/human/11_sulk/01_act_sulk/002_x12.webp",
+    "assets/human/11_sulk/01_act_sulk/002_x12.webp",
+    "assets/human/11_sulk/01_act_sulk/002_x12.webp",
+    "assets/human/11_sulk/01_act_sulk/002_x12.webp",
+    "assets/human/11_sulk/01_act_sulk/002_x12.webp",
+    "assets/human/11_sulk/01_act_sulk/002_x12.webp",
+    "assets/human/11_sulk/01_act_sulk/002_x12.webp",
+    "assets/human/11_sulk/01_act_sulk/002_x12.webp",
+    "assets/human/11_sulk/01_act_sulk/002_x12.webp",
+    "assets/human/11_sulk/01_act_sulk/002_x12.webp",
+    "assets/human/11_sulk/01_act_sulk/002_x12.webp"
+   ]
+  },
+  {
+   "act": null,
+   "frames": [
+    "assets/human/11_sulk/99_out/001.webp",
+    "assets/human/11_sulk/99_out/002.webp",
+    "assets/human/11_sulk/99_out/003.webp",
+    "assets/human/11_sulk/99_out/004.webp",
+    "assets/human/11_sulk/99_out/005.webp",
+    "assets/human/11_sulk/99_out/006.webp"
+   ]
+  }
+ ],
+ "12_balance": [
+  {
+   "act": null,
+   "frames": [
+    "assets/human/12_balance/00_in/001.webp",
+    "assets/human/12_balance/00_in/002.webp"
+   ]
+  },
+  {
+   "act": "stumble",
+   "frames": [
+    "assets/human/12_balance/01_act_stumble/001.webp",
+    "assets/human/12_balance/01_act_stumble/002.webp",
+    "assets/human/12_balance/01_act_stumble/003_x2.webp",
+    "assets/human/12_balance/01_act_stumble/003_x2.webp",
+    "assets/human/12_balance/01_act_stumble/004.webp",
+    "assets/human/12_balance/01_act_stumble/005.webp",
+    "assets/human/12_balance/01_act_stumble/006_x2.webp",
+    "assets/human/12_balance/01_act_stumble/006_x2.webp"
+   ]
+  },
+  {
+   "act": null,
+   "frames": [
+    "assets/human/12_balance/99_out/001.webp",
+    "assets/human/12_balance/99_out/002.webp",
+    "assets/human/12_balance/99_out/003.webp",
+    "assets/human/12_balance/99_out/004.webp",
+    "assets/human/12_balance/99_out/005.webp",
+    "assets/human/12_balance/99_out/006.webp",
+    "assets/human/12_balance/99_out/007.webp",
+    "assets/human/12_balance/99_out/008.webp",
+    "assets/human/12_balance/99_out/009.webp",
+    "assets/human/12_balance/99_out/010.webp",
+    "assets/human/12_balance/99_out/011.webp",
+    "assets/human/12_balance/99_out/012.webp",
+    "assets/human/12_balance/99_out/013.webp",
+    "assets/human/12_balance/99_out/014.webp",
+    "assets/human/12_balance/99_out/015.webp"
+   ]
+  }
+ ],
+ "13_faces": [
+  {
+   "act": null,
+   "frames": [
+    "assets/human/13_faces/00_in/001.webp"
+   ]
+  },
+  {
+   "act": "happy",
+   "frames": [
+    "assets/human/13_faces/01_act_happy/001_x4.webp",
+    "assets/human/13_faces/01_act_happy/001_x4.webp",
+    "assets/human/13_faces/01_act_happy/001_x4.webp",
+    "assets/human/13_faces/01_act_happy/001_x4.webp",
+    "assets/human/13_faces/01_act_happy/002_x4.webp",
+    "assets/human/13_faces/01_act_happy/002_x4.webp",
+    "assets/human/13_faces/01_act_happy/002_x4.webp",
+    "assets/human/13_faces/01_act_happy/002_x4.webp",
+    "assets/human/13_faces/01_act_happy/003_x4.webp",
+    "assets/human/13_faces/01_act_happy/003_x4.webp",
+    "assets/human/13_faces/01_act_happy/003_x4.webp",
+    "assets/human/13_faces/01_act_happy/003_x4.webp",
+    "assets/human/13_faces/01_act_happy/004_x4.webp",
+    "assets/human/13_faces/01_act_happy/004_x4.webp",
+    "assets/human/13_faces/01_act_happy/004_x4.webp",
+    "assets/human/13_faces/01_act_happy/004_x4.webp"
+   ]
+  },
+  {
+   "act": "excited",
+   "frames": [
+    "assets/human/13_faces/02_act_excited/001_x2.webp",
+    "assets/human/13_faces/02_act_excited/001_x2.webp",
+    "assets/human/13_faces/02_act_excited/002_x2.webp",
+    "assets/human/13_faces/02_act_excited/002_x2.webp",
+    "assets/human/13_faces/02_act_excited/003_x2.webp",
+    "assets/human/13_faces/02_act_excited/003_x2.webp",
+    "assets/human/13_faces/02_act_excited/004_x2.webp",
+    "assets/human/13_faces/02_act_excited/004_x2.webp",
+    "assets/human/13_faces/02_act_excited/005_x2.webp",
+    "assets/human/13_faces/02_act_excited/005_x2.webp",
+    "assets/human/13_faces/02_act_excited/006_x2.webp",
+    "assets/human/13_faces/02_act_excited/006_x2.webp",
+    "assets/human/13_faces/02_act_excited/007_x2.webp",
+    "assets/human/13_faces/02_act_excited/007_x2.webp",
+    "assets/human/13_faces/02_act_excited/008_x2.webp",
+    "assets/human/13_faces/02_act_excited/008_x2.webp"
+   ]
+  },
+  {
+   "act": "proud",
+   "frames": [
+    "assets/human/13_faces/03_act_proud/001_x4.webp",
+    "assets/human/13_faces/03_act_proud/001_x4.webp",
+    "assets/human/13_faces/03_act_proud/001_x4.webp",
+    "assets/human/13_faces/03_act_proud/001_x4.webp",
+    "assets/human/13_faces/03_act_proud/002_x4.webp",
+    "assets/human/13_faces/03_act_proud/002_x4.webp",
+    "assets/human/13_faces/03_act_proud/002_x4.webp",
+    "assets/human/13_faces/03_act_proud/002_x4.webp",
+    "assets/human/13_faces/03_act_proud/003_x4.webp",
+    "assets/human/13_faces/03_act_proud/003_x4.webp",
+    "assets/human/13_faces/03_act_proud/003_x4.webp",
+    "assets/human/13_faces/03_act_proud/003_x4.webp",
+    "assets/human/13_faces/03_act_proud/004_x4.webp",
+    "assets/human/13_faces/03_act_proud/004_x4.webp",
+    "assets/human/13_faces/03_act_proud/004_x4.webp",
+    "assets/human/13_faces/03_act_proud/004_x4.webp"
+   ]
+  },
+  {
+   "act": "calm",
+   "frames": [
+    "assets/human/13_faces/04_act_calm/001_x4.webp",
+    "assets/human/13_faces/04_act_calm/001_x4.webp",
+    "assets/human/13_faces/04_act_calm/001_x4.webp",
+    "assets/human/13_faces/04_act_calm/001_x4.webp",
+    "assets/human/13_faces/04_act_calm/002_x4.webp",
+    "assets/human/13_faces/04_act_calm/002_x4.webp",
+    "assets/human/13_faces/04_act_calm/002_x4.webp",
+    "assets/human/13_faces/04_act_calm/002_x4.webp",
+    "assets/human/13_faces/04_act_calm/003_x4.webp",
+    "assets/human/13_faces/04_act_calm/003_x4.webp",
+    "assets/human/13_faces/04_act_calm/003_x4.webp",
+    "assets/human/13_faces/04_act_calm/003_x4.webp",
+    "assets/human/13_faces/04_act_calm/004_x4.webp",
+    "assets/human/13_faces/04_act_calm/004_x4.webp",
+    "assets/human/13_faces/04_act_calm/004_x4.webp",
+    "assets/human/13_faces/04_act_calm/004_x4.webp"
+   ]
+  },
+  {
+   "act": "shy",
+   "frames": [
+    "assets/human/13_faces/05_act_shy/001_x4.webp",
+    "assets/human/13_faces/05_act_shy/001_x4.webp",
+    "assets/human/13_faces/05_act_shy/001_x4.webp",
+    "assets/human/13_faces/05_act_shy/001_x4.webp",
+    "assets/human/13_faces/05_act_shy/002_x4.webp",
+    "assets/human/13_faces/05_act_shy/002_x4.webp",
+    "assets/human/13_faces/05_act_shy/002_x4.webp",
+    "assets/human/13_faces/05_act_shy/002_x4.webp",
+    "assets/human/13_faces/05_act_shy/003_x4.webp",
+    "assets/human/13_faces/05_act_shy/003_x4.webp",
+    "assets/human/13_faces/05_act_shy/003_x4.webp",
+    "assets/human/13_faces/05_act_shy/003_x4.webp",
+    "assets/human/13_faces/05_act_shy/004_x4.webp",
+    "assets/human/13_faces/05_act_shy/004_x4.webp",
+    "assets/human/13_faces/05_act_shy/004_x4.webp",
+    "assets/human/13_faces/05_act_shy/004_x4.webp"
+   ]
+  },
+  {
+   "act": "sneaky",
+   "frames": [
+    "assets/human/13_faces/06_act_sneaky/001_x2.webp",
+    "assets/human/13_faces/06_act_sneaky/001_x2.webp",
+    "assets/human/13_faces/06_act_sneaky/002_x2.webp",
+    "assets/human/13_faces/06_act_sneaky/002_x2.webp",
+    "assets/human/13_faces/06_act_sneaky/003_x2.webp",
+    "assets/human/13_faces/06_act_sneaky/003_x2.webp",
+    "assets/human/13_faces/06_act_sneaky/004_x2.webp",
+    "assets/human/13_faces/06_act_sneaky/004_x2.webp",
+    "assets/human/13_faces/06_act_sneaky/005_x2.webp",
+    "assets/human/13_faces/06_act_sneaky/005_x2.webp",
+    "assets/human/13_faces/06_act_sneaky/006_x2.webp",
+    "assets/human/13_faces/06_act_sneaky/006_x2.webp",
+    "assets/human/13_faces/06_act_sneaky/007_x2.webp",
+    "assets/human/13_faces/06_act_sneaky/007_x2.webp",
+    "assets/human/13_faces/06_act_sneaky/008_x2.webp",
+    "assets/human/13_faces/06_act_sneaky/008_x2.webp"
+   ]
+  },
+  {
+   "act": "surprised",
+   "frames": [
+    "assets/human/13_faces/07_act_surprised/001_x2.webp",
+    "assets/human/13_faces/07_act_surprised/001_x2.webp",
+    "assets/human/13_faces/07_act_surprised/002_x2.webp",
+    "assets/human/13_faces/07_act_surprised/002_x2.webp",
+    "assets/human/13_faces/07_act_surprised/003_x2.webp",
+    "assets/human/13_faces/07_act_surprised/003_x2.webp",
+    "assets/human/13_faces/07_act_surprised/004_x2.webp",
+    "assets/human/13_faces/07_act_surprised/004_x2.webp",
+    "assets/human/13_faces/07_act_surprised/005_x2.webp",
+    "assets/human/13_faces/07_act_surprised/005_x2.webp",
+    "assets/human/13_faces/07_act_surprised/006_x2.webp",
+    "assets/human/13_faces/07_act_surprised/006_x2.webp",
+    "assets/human/13_faces/07_act_surprised/007_x2.webp",
+    "assets/human/13_faces/07_act_surprised/007_x2.webp",
+    "assets/human/13_faces/07_act_surprised/008_x2.webp",
+    "assets/human/13_faces/07_act_surprised/008_x2.webp"
+   ]
+  },
+  {
+   "act": "confused",
+   "frames": [
+    "assets/human/13_faces/08_act_confused/001_x4.webp",
+    "assets/human/13_faces/08_act_confused/001_x4.webp",
+    "assets/human/13_faces/08_act_confused/001_x4.webp",
+    "assets/human/13_faces/08_act_confused/001_x4.webp",
+    "assets/human/13_faces/08_act_confused/002_x4.webp",
+    "assets/human/13_faces/08_act_confused/002_x4.webp",
+    "assets/human/13_faces/08_act_confused/002_x4.webp",
+    "assets/human/13_faces/08_act_confused/002_x4.webp",
+    "assets/human/13_faces/08_act_confused/003_x4.webp",
+    "assets/human/13_faces/08_act_confused/003_x4.webp",
+    "assets/human/13_faces/08_act_confused/003_x4.webp",
+    "assets/human/13_faces/08_act_confused/003_x4.webp",
+    "assets/human/13_faces/08_act_confused/004_x4.webp",
+    "assets/human/13_faces/08_act_confused/004_x4.webp",
+    "assets/human/13_faces/08_act_confused/004_x4.webp",
+    "assets/human/13_faces/08_act_confused/004_x4.webp"
+   ]
+  },
+  {
+   "act": "bored",
+   "frames": [
+    "assets/human/13_faces/09_act_bored/001_x4.webp",
+    "assets/human/13_faces/09_act_bored/001_x4.webp",
+    "assets/human/13_faces/09_act_bored/001_x4.webp",
+    "assets/human/13_faces/09_act_bored/001_x4.webp",
+    "assets/human/13_faces/09_act_bored/002_x4.webp",
+    "assets/human/13_faces/09_act_bored/002_x4.webp",
+    "assets/human/13_faces/09_act_bored/002_x4.webp",
+    "assets/human/13_faces/09_act_bored/002_x4.webp",
+    "assets/human/13_faces/09_act_bored/003_x4.webp",
+    "assets/human/13_faces/09_act_bored/003_x4.webp",
+    "assets/human/13_faces/09_act_bored/003_x4.webp",
+    "assets/human/13_faces/09_act_bored/003_x4.webp",
+    "assets/human/13_faces/09_act_bored/004_x4.webp",
+    "assets/human/13_faces/09_act_bored/004_x4.webp",
+    "assets/human/13_faces/09_act_bored/004_x4.webp",
+    "assets/human/13_faces/09_act_bored/004_x4.webp"
+   ]
+  },
+  {
+   "act": "tired",
+   "frames": [
+    "assets/human/13_faces/10_act_tired/001_x3.webp",
+    "assets/human/13_faces/10_act_tired/001_x3.webp",
+    "assets/human/13_faces/10_act_tired/001_x3.webp",
+    "assets/human/13_faces/10_act_tired/002_x3.webp",
+    "assets/human/13_faces/10_act_tired/002_x3.webp",
+    "assets/human/13_faces/10_act_tired/002_x3.webp",
+    "assets/human/13_faces/10_act_tired/003_x3.webp",
+    "assets/human/13_faces/10_act_tired/003_x3.webp",
+    "assets/human/13_faces/10_act_tired/003_x3.webp",
+    "assets/human/13_faces/10_act_tired/004_x3.webp",
+    "assets/human/13_faces/10_act_tired/004_x3.webp",
+    "assets/human/13_faces/10_act_tired/004_x3.webp",
+    "assets/human/13_faces/10_act_tired/005_x3.webp",
+    "assets/human/13_faces/10_act_tired/005_x3.webp",
+    "assets/human/13_faces/10_act_tired/005_x3.webp",
+    "assets/human/13_faces/10_act_tired/006_x3.webp",
+    "assets/human/13_faces/10_act_tired/006_x3.webp",
+    "assets/human/13_faces/10_act_tired/006_x3.webp",
+    "assets/human/13_faces/10_act_tired/007_x3.webp",
+    "assets/human/13_faces/10_act_tired/007_x3.webp",
+    "assets/human/13_faces/10_act_tired/007_x3.webp",
+    "assets/human/13_faces/10_act_tired/008_x3.webp",
+    "assets/human/13_faces/10_act_tired/008_x3.webp",
+    "assets/human/13_faces/10_act_tired/008_x3.webp"
+   ]
+  },
+  {
+   "act": "worried",
+   "frames": [
+    "assets/human/13_faces/11_act_worried/001_x4.webp",
+    "assets/human/13_faces/11_act_worried/001_x4.webp",
+    "assets/human/13_faces/11_act_worried/001_x4.webp",
+    "assets/human/13_faces/11_act_worried/001_x4.webp",
+    "assets/human/13_faces/11_act_worried/002_x4.webp",
+    "assets/human/13_faces/11_act_worried/002_x4.webp",
+    "assets/human/13_faces/11_act_worried/002_x4.webp",
+    "assets/human/13_faces/11_act_worried/002_x4.webp",
+    "assets/human/13_faces/11_act_worried/003_x4.webp",
+    "assets/human/13_faces/11_act_worried/003_x4.webp",
+    "assets/human/13_faces/11_act_worried/003_x4.webp",
+    "assets/human/13_faces/11_act_worried/003_x4.webp",
+    "assets/human/13_faces/11_act_worried/004_x4.webp",
+    "assets/human/13_faces/11_act_worried/004_x4.webp",
+    "assets/human/13_faces/11_act_worried/004_x4.webp",
+    "assets/human/13_faces/11_act_worried/004_x4.webp"
+   ]
+  },
+  {
+   "act": "sad",
+   "frames": [
+    "assets/human/13_faces/12_act_sad/001_x4.webp",
+    "assets/human/13_faces/12_act_sad/001_x4.webp",
+    "assets/human/13_faces/12_act_sad/001_x4.webp",
+    "assets/human/13_faces/12_act_sad/001_x4.webp",
+    "assets/human/13_faces/12_act_sad/002_x4.webp",
+    "assets/human/13_faces/12_act_sad/002_x4.webp",
+    "assets/human/13_faces/12_act_sad/002_x4.webp",
+    "assets/human/13_faces/12_act_sad/002_x4.webp",
+    "assets/human/13_faces/12_act_sad/003_x4.webp",
+    "assets/human/13_faces/12_act_sad/003_x4.webp",
+    "assets/human/13_faces/12_act_sad/003_x4.webp",
+    "assets/human/13_faces/12_act_sad/003_x4.webp",
+    "assets/human/13_faces/12_act_sad/004_x4.webp",
+    "assets/human/13_faces/12_act_sad/004_x4.webp",
+    "assets/human/13_faces/12_act_sad/004_x4.webp",
+    "assets/human/13_faces/12_act_sad/004_x4.webp"
+   ]
+  },
+  {
+   "act": "crying",
+   "frames": [
+    "assets/human/13_faces/13_act_crying/001_x2.webp",
+    "assets/human/13_faces/13_act_crying/001_x2.webp",
+    "assets/human/13_faces/13_act_crying/002_x2.webp",
+    "assets/human/13_faces/13_act_crying/002_x2.webp",
+    "assets/human/13_faces/13_act_crying/003_x2.webp",
+    "assets/human/13_faces/13_act_crying/003_x2.webp",
+    "assets/human/13_faces/13_act_crying/004_x2.webp",
+    "assets/human/13_faces/13_act_crying/004_x2.webp",
+    "assets/human/13_faces/13_act_crying/005_x2.webp",
+    "assets/human/13_faces/13_act_crying/005_x2.webp",
+    "assets/human/13_faces/13_act_crying/006_x2.webp",
+    "assets/human/13_faces/13_act_crying/006_x2.webp",
+    "assets/human/13_faces/13_act_crying/007_x2.webp",
+    "assets/human/13_faces/13_act_crying/007_x2.webp",
+    "assets/human/13_faces/13_act_crying/008_x2.webp",
+    "assets/human/13_faces/13_act_crying/008_x2.webp"
+   ]
+  },
+  {
+   "act": "angry",
+   "frames": [
+    "assets/human/13_faces/14_act_angry/001_x2.webp",
+    "assets/human/13_faces/14_act_angry/001_x2.webp",
+    "assets/human/13_faces/14_act_angry/002_x2.webp",
+    "assets/human/13_faces/14_act_angry/002_x2.webp",
+    "assets/human/13_faces/14_act_angry/003_x2.webp",
+    "assets/human/13_faces/14_act_angry/003_x2.webp",
+    "assets/human/13_faces/14_act_angry/004_x2.webp",
+    "assets/human/13_faces/14_act_angry/004_x2.webp",
+    "assets/human/13_faces/14_act_angry/005_x2.webp",
+    "assets/human/13_faces/14_act_angry/005_x2.webp",
+    "assets/human/13_faces/14_act_angry/006_x2.webp",
+    "assets/human/13_faces/14_act_angry/006_x2.webp",
+    "assets/human/13_faces/14_act_angry/007_x2.webp",
+    "assets/human/13_faces/14_act_angry/007_x2.webp",
+    "assets/human/13_faces/14_act_angry/008_x2.webp",
+    "assets/human/13_faces/14_act_angry/008_x2.webp"
+   ]
+  },
+  {
+   "act": "disgusted",
+   "frames": [
+    "assets/human/13_faces/15_act_disgusted/001_x3.webp",
+    "assets/human/13_faces/15_act_disgusted/001_x3.webp",
+    "assets/human/13_faces/15_act_disgusted/001_x3.webp",
+    "assets/human/13_faces/15_act_disgusted/002_x3.webp",
+    "assets/human/13_faces/15_act_disgusted/002_x3.webp",
+    "assets/human/13_faces/15_act_disgusted/002_x3.webp",
+    "assets/human/13_faces/15_act_disgusted/003_x3.webp",
+    "assets/human/13_faces/15_act_disgusted/003_x3.webp",
+    "assets/human/13_faces/15_act_disgusted/003_x3.webp",
+    "assets/human/13_faces/15_act_disgusted/004_x3.webp",
+    "assets/human/13_faces/15_act_disgusted/004_x3.webp",
+    "assets/human/13_faces/15_act_disgusted/004_x3.webp"
+   ]
+  },
+  {
+   "act": "scared",
+   "frames": [
+    "assets/human/13_faces/16_act_scared/001_x2.webp",
+    "assets/human/13_faces/16_act_scared/001_x2.webp",
+    "assets/human/13_faces/16_act_scared/002_x2.webp",
+    "assets/human/13_faces/16_act_scared/002_x2.webp",
+    "assets/human/13_faces/16_act_scared/003_x2.webp",
+    "assets/human/13_faces/16_act_scared/003_x2.webp",
+    "assets/human/13_faces/16_act_scared/004_x2.webp",
+    "assets/human/13_faces/16_act_scared/004_x2.webp",
+    "assets/human/13_faces/16_act_scared/005_x2.webp",
+    "assets/human/13_faces/16_act_scared/005_x2.webp",
+    "assets/human/13_faces/16_act_scared/006_x2.webp",
+    "assets/human/13_faces/16_act_scared/006_x2.webp",
+    "assets/human/13_faces/16_act_scared/007_x2.webp",
+    "assets/human/13_faces/16_act_scared/007_x2.webp",
+    "assets/human/13_faces/16_act_scared/008_x2.webp",
+    "assets/human/13_faces/16_act_scared/008_x2.webp"
+   ]
+  },
+  {
+   "act": null,
+   "frames": [
+    "assets/human/13_faces/99_out/001.webp"
+   ]
+  }
+ ]
+}

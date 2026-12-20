@@ -1,0 +1,136 @@
+# Human being on a scale
+
+A little person lives on the front edge of an old brass scale. Left alone, they dangle
+their legs, dream, smile and sometimes jump for joy. Pull the other pan and they are not
+amused: they get sad, angry or worried, or lose their balance.
+
+![The person sitting on the left pan of the scale](docs/screenshot.png)
+
+The site is plain HTML, CSS and JavaScript on a canvas, without a framework or build step.
+
+## Run it
+
+You need [Node.js](https://nodejs.org) 20.11 or newer. There is nothing to install.
+
+```
+npm start
+```
+
+Then open http://localhost:5173. Opening `index.html` directly does not work, because
+browsers do not let local files load other files.
+
+## What you can do
+
+| Control | Effect |
+|---|---|
+| Pull the right pan, or hold the up or down arrow key | The person reacts (see below) |
+| First row of buttons, or keys 1 to 9 and 0 | Choose what the person does |
+| Second row, or the left and right arrow keys | Repeat one small action |
+| "On their own" | Back to relaxed, random behaviour |
+
+How the person takes the pulling:
+
+- **gently:** surprised, then sad
+- **for a long time, or three times in a row:** angry
+- **very hard:** afraid
+- **rocking or jerking:** they stumble until it stops; any touch may do that too
+
+A few seconds after you let go, it is forgiven. Every action starts and ends standing, so
+someone sitting always stands up first.
+
+## Project layout
+
+```
+site/            the website; this folder is all a web host needs
+  js/app.js        loading, drawing, controls
+  js/player.js     which frame comes next
+  js/idle.js       what the person does when left alone
+  js/temper.js     how pulling changes the mood
+  js/scale.js      the swinging scale
+  config.json      all settings
+  manifest.json    list of frames (generated)
+  assets/          cut images (generated)
+art/             original drawings
+tools/           Python scripts that cut art/ into site/assets/
+test/            tests, run with "npm test"
+server.js        local server for development
+```
+
+## Settings
+
+Everything is in `site/config.json`; reload the page after a change.
+
+| Setting | Meaning |
+|---|---|
+| `fps`, `hurry` | Playback speed, and how much faster it gets while another action waits |
+| `idle` | Life alone: `often` a sequence is picked, chance to `stay` with it, `seconds` per action; `afterChoice`: seconds until they go back to it after a button |
+| `moods` | Actions that can show each feeling; one is picked at random |
+| `temper` | Limits for the feelings, e.g. `{ "patience": 10 }`; see `site/js/temper.js` |
+| `stumble` | `shake`: how heavy a movement must be; `chance`: stumbling at a touch |
+| `balance` | `rest`: resting angle; `give`: how far pulling moves the bar; `reaction`: how much the person's movements shake it; `swing`, `damping`, `max` |
+| `edge`, `figureHeight` | Place and size of the person, in pixels of the scale |
+| `frameAnchor` | Point in a frame that sits on the pan's edge (0 to 1) |
+| `seated` | Sequences that are not standing |
+| `sequences` | Overrides, e.g. `"02_sit": { "label": "Dangle", "fps": 6 }` |
+
+To place the person by eye, press **C** on localhost, drag, resize with the mouse wheel and
+click **Save placement**. Shift + drag moves only the current sequence.
+
+## Change the drawings
+
+This needs Python 3 and the packages in `tools/requirements.txt`:
+
+```
+pip install -r tools/requirements.txt
+npm run frames     # cut the people and faces
+npm run scale      # cut the scale
+```
+
+`npm run frames` replaces the sequence folders in `site/assets/human/`. `SEQUENCES` in
+`tools/slice_sheets.py` says which of a sheet's frames (counted left to right, top to
+bottom) form which action:
+
+```
+site/assets/human/02_sit/
+  00_in/               sitting down, plays once
+  01_act_look_left/    a small action, gets its own button
+  ...
+  99_out/              standing up, plays once
+```
+
+To add a sheet, save it in `art/`, add it to `SEQUENCES` and run the command again.
+`face("proud", ANGRY, [36])` puts a face from `art/faces.jpeg` on another frame's body.
+
+## Put it on a real web server
+
+The site consists of static files only, so any web server will do. Node.js, Python and
+`server.js` are not needed there.
+
+1. Update the list of frames: `npm run manifest`
+2. Copy the contents of `site/` to the server, for example:
+
+   ```
+   scp -r site/* user@example.com:/var/www/scale/
+   ```
+
+3. Point the web server to that folder. For **nginx**:
+
+   ```nginx
+   server {
+       listen 80;
+       server_name example.com;
+       root /var/www/scale;
+       index index.html;
+
+       location / {
+           add_header Cache-Control "no-cache";   # always check for a newer version
+       }
+   }
+   ```
+
+   Check and load it with `sudo nginx -t && sudo systemctl reload nginx`, then add HTTPS,
+   for example with `sudo certbot --nginx -d example.com`.
+
+With **Apache** or ordinary web space, copying the files into the web folder (often
+`/var/www/html` or `htdocs`) is enough. A subfolder such as `example.com/scale/` works
+too, because all paths are relative.

@@ -1,0 +1,105 @@
+{
+  "title": "Human being on a scale",
+  "background": "#bcc6c3",
+  "scale": "assets/scale",
+  "edge": {
+    "x": 520,
+    "y": 1366
+  },
+  "figureHeight": 420,
+  "fps": 8,
+  "hurry": 2,
+  "balance": {
+    "rest": -2.5,
+    "max": 4,
+    "swing": 1.8,
+    "damping": 0.16,
+    "reaction": 0.5,
+    "give": 2
+  },
+  "moods": {
+    "surprised": [
+      ["02_sit", "surprised"],
+      ["13_faces", "surprised"],
+      ["13_faces", "confused"],
+      ["08_wondering", "shrug"]
+    ],
+    "sad": [
+      ["02_sit", "sad"],
+      ["02_sit", "worry"],
+      ["04_sad", "downcast"],
+      ["04_sad", "heartache"],
+      ["04_sad", "withdrawn"],
+      ["13_faces", "crying"],
+      ["13_faces", "worried"],
+      ["13_faces", "sad"],
+      ["13_faces", "tired"],
+      ["13_faces", "bored"],
+      ["13_faces", "disgusted"],
+      ["08_wondering", "doubt"]
+    ],
+    "angry": [
+      ["05_angry", "cross_arms"],
+      ["05_angry", "point"],
+      ["05_angry", "shake_fist"],
+      ["05_angry", "stomp"],
+      ["05_angry", "glare"],
+      ["13_faces", "angry"],
+      ["13_faces", "disgusted"],
+      ["09_arguing", "accuse"],
+      ["09_arguing", "refuse"],
+      ["09_arguing", "dismiss"],
+      ["10_protest", "argue"],
+      ["10_protest", "hands_on_hips"]
+    ],
+    "afraid": [
+      ["13_faces", "scared"],
+      ["13_faces", "worried"],
+      ["13_faces", "crying"],
+      ["09_arguing", "despair"],
+      ["10_protest", "despair"],
+      ["06_afraid"]
+    ]
+  },
+  "start": "01_stand",
+  "frameAnchor": {
+    "x": 0.5,
+    "y": 0.7778
+  },
+  "sequences": {
+    "12_balance": {
+      "hurry": 1.3
+    }
+  },
+  "idle": {
+    "seconds": [3, 8],
+    "afterChoice": 20,
+    "play": {
+      "02_sit": {
+        "often": 5,
+        "stay": 0.8,
+        "acts": ["look_left", "lean", "look_right", "dream", "swing_legs", "smile", "calm", "proud", "shy"]
+      },
+      "03_happy": {
+        "often": 3,
+        "stay": 0.4,
+        "acts": ["hand_on_heart", "laugh", "clap", "cheer", "jump", "open_arms", "wave"]
+      },
+      "01_stand": {
+        "often": 2
+      },
+      "13_faces": {
+        "often": 2,
+        "stay": 0.4,
+        "acts": ["happy", "excited", "proud", "calm", "shy", "sneaky"]
+      }
+    }
+  },
+  "seated": ["02_sit", "11_sulk", "07_hide"],
+  "stumble": {
+    "shake": 5,
+    "atLeast": 1.5,
+    "pause": 5,
+    "chance": 0.35
+  }
+}
