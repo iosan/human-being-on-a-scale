@@ -6,7 +6,7 @@ amused: they get sad, angry or worried, or lose their balance.
 
 **[Try it here](https://iosan.github.io/human-being-on-a-scale/)**
 
-![The person sitting on the left pan of the scale](docs/screenshot.png)
+![The person sitting on the left pan of the scale, with words such as hope and peace in the background](docs/screenshot.png)
 
 The site is plain HTML, CSS and JavaScript on a canvas, without a framework or build step.
 
