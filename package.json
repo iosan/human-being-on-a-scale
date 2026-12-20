@@ -4,10 +4,11 @@
   "description": "A little person lives on the front edge of a scale and reacts to what you do with it.",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=20.11" },
+  "engines": { "node": ">=22" },
   "scripts": {
     "start": "node server.js",
-    "test": "node --test",
+    "test": "node --test \"test/*.test.js\"",
+    "coverage": "node --test --experimental-test-coverage \"test/*.test.js\"",
     "manifest": "node server.js --manifest",
     "frames": "python tools/slice_sheets.py && node server.js --manifest",
     "scale": "python tools/slice_scale.py"
