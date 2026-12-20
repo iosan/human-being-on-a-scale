@@ -49,6 +49,7 @@ site/            the website; this folder is all a web host needs
   js/idle.js       what the person does when left alone
   js/temper.js     how pulling changes the mood
   js/scale.js      the swinging scale
+  js/loader.js     loads the images, a few at a time
   config.json      all settings
   manifest.json    list of frames (generated)
   assets/          cut images (generated)

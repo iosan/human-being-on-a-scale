@@ -1,4 +1,5 @@
 import { Idle } from './idle.js';
+import { Loader } from './loader.js';
 import { Player } from './player.js';
 import { Scale } from './scale.js';
 import { Temper } from './temper.js';
@@ -19,12 +20,13 @@ const getJson = async (url) => {
 
 const encodePath = (p) => p.split('/').map(encodeURIComponent).join('/');
 
-async function loadImage(path) {
+const loader = new Loader();
+const loadImage = (path) => loader.run(async () => {
   const img = new Image();
   img.src = encodePath(path);
   try { await img.decode(); } catch { throw new Error(`Could not load image: ${path}`); }
   return img;
-}
+});
 
 const label = (name) => {
   const s = name.replace(/^\d+[\s_-]*/, '').replace(/[\s_-]+/g, ' ').trim() || name;
@@ -421,7 +423,8 @@ async function main() {
     if (!loading.has(path)) {
       loading.set(path, loadImage(path).then((img) => {
         measure(img);
-        $('message').textContent = `Loading ${++done} of ${total}`;
+        done++;
+        if (!failed) $('message').textContent = `Loading ${Math.round(100 * done / total)} %`;
         return img;
       }));
     }
@@ -464,4 +467,9 @@ async function main() {
   requestAnimationFrame(tick);
 }
 
-main().catch((err) => { console.error(err); $('message').textContent = err.message; });
+let failed = false;
+main().catch((err) => {
+  failed = true;
+  console.error(err);
+  $('message').textContent = `${err.message}. Please reload the page.`;
+});
