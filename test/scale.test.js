@@ -115,7 +115,7 @@ test('finds the right pan, also when it has moved', () => {
   }
 });
 
-test('draws every part, with the bar behind its anchor and the pans in front', () => {
+test('draws every part, with the bar in front of the pole and the pans in front of the bar', () => {
   const scale = make();
   const drawn = [];
   let depth = 0;
@@ -131,6 +131,5 @@ test('draws every part, with the bar behind its anchor and the pans in front', (
   });
   scale.draw(ctx);
   assert.equal(depth, 0);
-  assert.deepEqual(drawn, ['bar_left', 'bar_right', 'base', 'needle', 'bolt',
-    'pan_left', 'bar_left', 'pan_right', 'bar_right']);
+  assert.deepEqual(drawn, ['base', 'bar', 'needle', 'bolt', 'pan_left', 'pan_right']);
 });

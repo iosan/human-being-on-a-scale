@@ -29,7 +29,7 @@ export class Scale {
     // Swaying from before is not the fault of whoever takes hold now.
     if (this.pulledTo === null) this.shake = 0;
     const { rest, give } = this.balance;
-    this.effort = Math.atan(y / (this.hang.pan_right[0] - this.hinge[1])) / RAD;
+    this.effort = Math.atan(y / (this.hang.pan_right[0] - this.pivot[0])) / RAD;
     this.pulledTo = rest + give * Math.tanh(this.effort / give / 1.5);
   }
 
@@ -72,10 +72,13 @@ export class Scale {
     this.shake += (Math.abs(this.speed) - this.shake) * (1 - Math.exp(-seconds / 0.6));
   }
 
-  /** How far a pan has moved down from its place on a level bar. */
+  /** How far a pan has moved with the end of the bar from its place on a level bar. */
   offset(pan) {
-    const hinge = this.hinge[pan === 'pan_left' ? 0 : 1];
-    return { x: 0, y: (this.hang[pan][0] - hinge) * Math.tan(this.angle * RAD) };
+    const x = this.hang[pan][0] - this.pivot[0];
+    const y = this.hang[pan][1] - this.pivot[1];
+    const sin = Math.sin(this.angle * RAD);
+    const cos = Math.cos(this.angle * RAD);
+    return { x: x * cos - y * sin - x, y: x * sin + y * cos - y };
   }
 
   /** Draw in scale coordinates; the caller has set up the transform. */
@@ -84,34 +87,15 @@ export class Scale {
       const { x, y } = this.parts[name];
       ctx.drawImage(this.images[name], x + o.x, y + o.y);
     };
-    // Each arm slopes away from its hinge, so it never parts from the anchor.
-    const bar = (side, clip) => {
-      const slope = Math.tan(this.angle * RAD);
-      ctx.save();
-      ctx.transform(1, slope, 0, 1, 0, -slope * this.hinge[side]);
-      if (clip) {
-        ctx.beginPath();
-        ctx.rect(...clip);
-        ctx.clip();
-      }
-      put(side ? 'bar_right' : 'bar_left');
-      ctx.restore();
-    };
-    bar(0);
-    bar(1);
-    put('base'); // with the bar's anchor, which stands still
-
+    put('base');
     ctx.save();
     ctx.translate(...this.pivot);
     ctx.rotate(this.angle * RAD);
     ctx.translate(-this.pivot[0], -this.pivot[1]);
+    put('bar');
     put('needle');
     ctx.restore();
     put('bolt');
-
-    for (const [side, pan] of ['pan_left', 'pan_right'].entries()) {
-      put(pan, this.offset(pan));
-      bar(side, this.front[side]); // one side of the bar's hook is in front of the pan's hook
-    }
+    for (const pan of ['pan_left', 'pan_right']) put(pan, this.offset(pan));
   }
 }

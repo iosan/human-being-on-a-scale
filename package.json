@@ -1,6 +1,6 @@
 {
   "name": "human-being-on-a-scale",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "description": "A little person lives on the front edge of a scale and reacts to what you do with it.",
   "private": true,
   "type": "module",

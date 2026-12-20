@@ -4,6 +4,15 @@ All notable changes to this project are listed here. Versions follow
 [Semantic Versioning](https://semver.org): the first number changes when something stops
 working as before, the second for new features, the third for corrections.
 
+## [1.2.0] - 2026-12-20
+
+### Changed
+
+- The scale has a new pole, a decorated bar and a new needle, all seen from the same low
+  angle as the pans. The ornament on top is gone.
+- The bar is one piece that turns around its bolt, and the pans hang from the rings at its
+  ends.
+
 ## [1.1.1] - 2026-12-20
 
 ### Fixed
@@ -49,6 +58,7 @@ First version.
 - An action chosen right after letting go of the pan is no longer replaced by a random one.
 - Touching the pan gently while the scale still sways no longer makes the person stumble.
 
+[1.2.0]: https://github.com/iosan/human-being-on-a-scale/releases/tag/v1.2.0
 [1.1.1]: https://github.com/iosan/human-being-on-a-scale/releases/tag/v1.1.1
 [1.1.0]: https://github.com/iosan/human-being-on-a-scale/releases/tag/v1.1.0
 [1.0.0]: https://github.com/iosan/human-being-on-a-scale/releases/tag/v1.0.0
