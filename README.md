@@ -4,6 +4,8 @@ A little person lives on the front edge of an old brass scale. Left alone, they 
 their legs, dream, smile and sometimes jump for joy. Pull the other pan and they are not
 amused: they get sad, angry or worried, or lose their balance.
 
+**[Try it here](https://iosan.github.io/human-being-on-a-scale/)**
+
 ![The person sitting on the left pan of the scale](docs/screenshot.png)
 
 The site is plain HTML, CSS and JavaScript on a canvas, without a framework or build step.
@@ -100,6 +102,11 @@ site/assets/human/02_sit/
 
 To add a sheet, save it in `art/`, add it to `SEQUENCES` and run the command again.
 `face("proud", ANGRY, [36])` puts a face from `art/faces.jpeg` on another frame's body.
+
+## GitHub Pages
+
+Every push to `main` runs the tests and then publishes `site/` on GitHub Pages
+(`.github/workflows/pages.yml`).
 
 ## Put it on a real web server
 
